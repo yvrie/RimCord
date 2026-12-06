@@ -1,0 +1,236 @@
+{
+  "application_id": "1434950358639181945",
+  "format": {
+    "type": "PNG",
+    "size": "1024x1024",
+    "min_size": "512x512"
+  },
+  "note": "Keys must be uploaded under Rich Presence > Art Assets of the RimCord Discord application with exactly these names. After all extended keys are uploaded, set AssetRegistry.ExtendedArtworkUploaded = true.",
+  "assets": [
+    {
+      "key": "rimworld_raid",
+      "status": "uploaded",
+      "purpose": "Raids and defending the colony"
+    },
+    {
+      "key": "rimworld_mentalbreak",
+      "status": "uploaded",
+      "purpose": "Mental breaks"
+    },
+    {
+      "key": "cassandra",
+      "status": "uploaded",
+      "purpose": "Small image: Cassandra storyteller"
+    },
+    {
+      "key": "phoebe",
+      "status": "uploaded",
+      "purpose": "Small image: Phoebe storyteller"
+    },
+    {
+      "key": "randy",
+      "status": "uploaded",
+      "purpose": "Small image: Randy storyteller"
+    },
+    {
+      "key": "random",
+      "status": "uploaded",
+      "purpose": "Small image: other or modded storytellers"
+    },
+    {
+      "key": "rimworld",
+      "status": "pending",
+      "purpose": "Default large image in game"
+    },
+    {
+      "key": "rimworld_menu",
+      "status": "pending",
+      "purpose": "Large image in menus"
+    },
+    {
+      "key": "emergency_fire",
+      "status": "pending",
+      "purpose": "Emergency: fire"
+    },
+    {
+      "key": "emergency_cold",
+      "status": "pending",
+      "purpose": "Emergency: cold"
+    },
+    {
+      "key": "emergency_heat",
+      "status": "pending",
+      "purpose": "Emergency: heat"
+    },
+    {
+      "key": "emergency_starvation",
+      "status": "pending",
+      "purpose": "Emergency: starvation"
+    },
+    {
+      "key": "emergency_disease",
+      "status": "pending",
+      "purpose": "Emergency: disease"
+    },
+    {
+      "key": "emergency_infestation",
+      "status": "pending",
+      "purpose": "Emergency: infestation"
+    },
+    {
+      "key": "emergency_manhunter",
+      "status": "pending",
+      "purpose": "Emergency: manhunter"
+    },
+    {
+      "key": "emergency_power",
+      "status": "pending",
+      "purpose": "Emergency: power"
+    },
+    {
+      "key": "emergency_breach",
+      "status": "pending",
+      "purpose": "Emergency: breach"
+    },
+    {
+      "key": "emergency_destroyed",
+      "status": "pending",
+      "purpose": "Event: colony lost"
+    },
+    {
+      "key": "caravan",
+      "status": "pending",
+      "purpose": "Activity: travelling with a caravan"
+    },
+    {
+      "key": "worldmap",
+      "status": "pending",
+      "purpose": "Activity: viewing the world map"
+    },
+    {
+      "key": "trade",
+      "status": "pending",
+      "purpose": "Activity: trading"
+    },
+    {
+      "key": "research",
+      "status": "pending",
+      "purpose": "Activity: researching"
+    },
+    {
+      "key": "ship_launch",
+      "status": "pending",
+      "purpose": "Activity: launching the ship"
+    },
+    {
+      "key": "season_spring",
+      "status": "pending",
+      "purpose": "Fallback large image in spring"
+    },
+    {
+      "key": "season_summer",
+      "status": "pending",
+      "purpose": "Fallback large image in summer"
+    },
+    {
+      "key": "season_fall",
+      "status": "pending",
+      "purpose": "Fallback large image in fall"
+    },
+    {
+      "key": "season_winter",
+      "status": "pending",
+      "purpose": "Fallback large image in winter"
+    },
+    {
+      "key": "biome_temperateforest",
+      "status": "pending",
+      "purpose": "Large image for the biome (BiomeDef temperateforest)"
+    },
+    {
+      "key": "biome_borealforest",
+      "status": "pending",
+      "purpose": "Large image for the biome (BiomeDef borealforest)"
+    },
+    {
+      "key": "biome_tundra",
+      "status": "pending",
+      "purpose": "Large image for the biome (BiomeDef tundra)"
+    },
+    {
+      "key": "biome_icesheet",
+      "status": "pending",
+      "purpose": "Large image for the biome (BiomeDef icesheet)"
+    },
+    {
+      "key": "biome_seaice",
+      "status": "pending",
+      "purpose": "Large image for the biome (BiomeDef seaice)"
+    },
+    {
+      "key": "biome_aridshrubland",
+      "status": "pending",
+      "purpose": "Large image for the biome (BiomeDef aridshrubland)"
+    },
+    {
+      "key": "biome_desert",
+      "status": "pending",
+      "purpose": "Large image for the biome (BiomeDef desert)"
+    },
+    {
+      "key": "biome_extremedesert",
+      "status": "pending",
+      "purpose": "Large image for the biome (BiomeDef extremedesert)"
+    },
+    {
+      "key": "biome_tropicalrainforest",
+      "status": "pending",
+      "purpose": "Large image for the biome (BiomeDef tropicalrainforest)"
+    },
+    {
+      "key": "biome_tropicalswamp",
+      "status": "pending",
+      "purpose": "Large image for the biome (BiomeDef tropicalswamp)"
+    },
+    {
+      "key": "biome_temperateswamp",
+      "status": "pending",
+      "purpose": "Large image for the biome (BiomeDef temperateswamp)"
+    },
+    {
+      "key": "biome_coldbog",
+      "status": "pending",
+      "purpose": "Large image for the biome (BiomeDef coldbog)"
+    },
+    {
+      "key": "gravship",
+      "status": "pending",
+      "purpose": "Activity: flying a gravship (Odyssey)"
+    },
+    {
+      "key": "orbit",
+      "status": "pending",
+      "purpose": "Activity: in orbit (Odyssey)"
+    },
+    {
+      "key": "ritual",
+      "status": "pending",
+      "purpose": "Activity: holding a ritual (Ideology)"
+    },
+    {
+      "key": "psycast",
+      "status": "pending",
+      "purpose": "Activity: psycasting (Royalty)"
+    },
+    {
+      "key": "mechanitor",
+      "status": "pending",
+      "purpose": "Activity: gestating mechanoids (Biotech)"
+    },
+    {
+      "key": "monolith",
+      "status": "pending",
+      "purpose": "Activity: studying anomalies (Anomaly)"
+    }
+  ]
+}

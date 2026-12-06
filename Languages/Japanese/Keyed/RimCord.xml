@@ -1,109 +1,474 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-    <!-- Settings -->
-    <RimCord_Settings_Section_Status>ステータス表示</RimCord_Settings_Section_Status>
-    <RimCord_Settings_Section_MainMenu>メインメニュー</RimCord_Settings_Section_MainMenu>
-    <RimCord_Settings_Section_Events>イベントと警告</RimCord_Settings_Section_Events>
-    <RimCord_Settings_Section_Button>カスタムボタン</RimCord_Settings_Section_Button>
-    <RimCord_Settings_Header>RimCord 設定</RimCord_Settings_Header>
-    <RimCord_Settings_HeaderDesc>RimWorld の Discord Rich Presence 統合を設定</RimCord_Settings_HeaderDesc>
-
-    <RimCord_EnableRichPresence>Rich Presence を有効化</RimCord_EnableRichPresence>
-    <RimCord_EnableRichPresenceDesc>Discord Rich Presence 統合のメインスイッチ</RimCord_EnableRichPresenceDesc>
-
-    <RimCord_ShowColonyName>コロニー名を表示</RimCord_ShowColonyName>
-    <RimCord_ShowColonyNameDesc>Discord ステータスにコロニー名を表示</RimCord_ShowColonyNameDesc>
-
-    <RimCord_ShowColonistCount>入植者数を表示</RimCord_ShowColonistCount>
-    <RimCord_ShowColonistCountDesc>現在の入植者数を表示</RimCord_ShowColonistCountDesc>
-    <RimCord_ShowInGameYear>ゲーム内の年を表示</RimCord_ShowInGameYear>
-    <RimCord_ShowInGameYearDesc>Discordステータスに現在のゲーム内年を表示します</RimCord_ShowInGameYearDesc>
-    <RimCord_ShowInGameQuadrum>季節/月を表示</RimCord_ShowInGameQuadrum>
-    <RimCord_ShowInGameQuadrumDesc>Discordステータスに現在の季節または月を表示します</RimCord_ShowInGameQuadrumDesc>
-
-
-    <RimCord_EnablePauseDetection>一時停止状態を検出</RimCord_EnablePauseDetection>
-    <RimCord_EnablePauseDetectionDesc>ゲームが一時停止中のとき Discord に一時停止ステータスを表示</RimCord_EnablePauseDetectionDesc>
-    <RimCord_PauseDisplayDelaySeconds>一時停止表示までの遅延秒数 (0-3600)</RimCord_PauseDisplayDelaySeconds>
-    <RimCord_PauseDisplayDelaySecondsDesc>一時停止ステータスを表示するまで RimCord が待つ時間。0 にすると即時表示します。</RimCord_PauseDisplayDelaySecondsDesc>
-    <RimCord_PauseDisplayDelayRangeWarning>一時停止遅延は 0 から 3600 秒の数値にしてください</RimCord_PauseDisplayDelayRangeWarning>
-    <RimCord_ShowMainMenuModCount>メインメニューのMOD数を表示</RimCord_ShowMainMenuModCount>
-    <RimCord_ShowMainMenuModCountDesc>メインメニュー閲覧中に有効な非公式MODの数を表示</RimCord_ShowMainMenuModCountDesc>
-
-    <RimCord_ShowBiome>バイオームを表示</RimCord_ShowBiome>
-    <RimCord_ShowBiomeDesc>Discord ステータスに現在のバイオームを表示</RimCord_ShowBiomeDesc>
-
-    <RimCord_ShowStorytellerIcon>語り手アイコンを表示</RimCord_ShowStorytellerIcon>
-    <RimCord_ShowStorytellerIconDesc>Discord の小さい画像を現在の語り手（カサンドラ、フィービー、ランディ、またはMOD）に合わせて表示</RimCord_ShowStorytellerIconDesc>
-    <RimCord_ShowLetterEvents>レターイベントを表示</RimCord_ShowLetterEvents>
-    <RimCord_ShowLetterEventsDesc>Discord のステータスにレターイベントと直近イベントのフォールバックを表示します</RimCord_ShowLetterEventsDesc>
-    <RimCord_ShowThreatAlerts>脅威アラートを表示</RimCord_ShowThreatAlerts>
-    <RimCord_ShowThreatAlertsDesc>Discord のステータスに襲撃と精神崩壊のアラートを表示します</RimCord_ShowThreatAlertsDesc>
-    <RimCord_ShowGameConditions>ゲームコンディションを表示</RimCord_ShowGameConditions>
-    <RimCord_ShowGameConditionsDesc>Discord のステータスに有毒降下物や太陽フレアなどの進行中のゲームコンディションを表示します</RimCord_ShowGameConditionsDesc>
-
-
-    <RimCord_EnableCustomButton>カスタムDiscordボタンを有効化</RimCord_EnableCustomButton>
-    <RimCord_EnableCustomButtonDesc>Rich Presenceにクリック可能なボタンを追加（Twitch、Patreonなど）</RimCord_EnableCustomButtonDesc>
-    <RimCord_ButtonNote>注意：ボタンはあなたのプロフィールを見ている他の人にのみ表示され、自分には表示されません。</RimCord_ButtonNote>
-    <RimCord_DefaultButtonLabel>ライブを見る</RimCord_DefaultButtonLabel>
-    <RimCord_CustomButtonLabel>ボタンラベル（最大32文字）</RimCord_CustomButtonLabel>
-    <RimCord_CustomButtonUrl>ボタンURL（https://で始まる必要があります）</RimCord_CustomButtonUrl>
-    <RimCord_UrlWarning>URLはDiscordボタンで有効にするためにhttps://で始まる必要があります</RimCord_UrlWarning>
-
-    <!-- Status Messages -->
-    <RimCord_Status_Playing>RimWorld をプレイ中</RimCord_Status_Playing>
-    <RimCord_Status_PlayingRimWorld>RimWorld をプレイ中</RimCord_Status_PlayingRimWorld>
-    <RimCord_Status_Paused>ゲーム一時停止中</RimCord_Status_Paused>
-
-    <!-- Activity Messages -->
-    <RimCord_Activity_Raid>襲撃中！</RimCord_Activity_Raid>
-    <RimCord_Activity_MentalBreak>精神崩壊を管理中</RimCord_Activity_MentalBreak>
-
-    <!-- Game Info -->
-    <RimCord_Colonist>入植者</RimCord_Colonist>
-    <RimCord_Colonists>入植者</RimCord_Colonists>
-    <RimCord_ColonyLost>Colony Lost</RimCord_ColonyLost>
-    <RimCord_Year>年</RimCord_Year>
-
-    <!-- Menu -->
-    <RimCord_MainMenu>メインメニュー</RimCord_MainMenu>
-    <RimCord_BrowsingMods>MODと設定を閲覧中</RimCord_BrowsingMods>
-
-    <!-- Events -->
-    <RimCord_UnderAttack>襲撃中！</RimCord_UnderAttack>
-    <RimCord_RaidBy>{0}の襲撃</RimCord_RaidBy>
-    <RimCord_MentalBreak>精神崩壊</RimCord_MentalBreak>
-    <RimCord_Event>イベント</RimCord_Event>
-
-    <!-- Mod Count -->
-    <RimCord_Mod>MOD</RimCord_Mod>
-    <RimCord_Mods>MOD</RimCord_Mods>
-
-    <!-- Paused Context -->
-    <RimCord_Paused_Planning>計画中</RimCord_Paused_Planning>
-    <RimCord_Paused_Raid_Interior>一時停止: 内部に落下!</RimCord_Paused_Raid_Interior>
-    <RimCord_Paused_Raid_Assault>一時停止: 反撃を計画中</RimCord_Paused_Raid_Assault>
-    <RimCord_Paused_Raid_Sappers>一時停止: 防衛線を無視</RimCord_Paused_Raid_Sappers>
-    <RimCord_Paused_Raid_Siege>一時停止: 迫撃砲を持参</RimCord_Paused_Raid_Siege>
-    <RimCord_Paused_Raid_Mechanoid>一時停止: メカノイドの脅威</RimCord_Paused_Raid_Mechanoid>
-    <RimCord_Paused_Raid_Generic>一時停止: {0}が攻撃中</RimCord_Paused_Raid_Generic>
-    <RimCord_Paused_Raid_Default>一時停止: 攻撃を受けている</RimCord_Paused_Raid_Default>
-    <RimCord_Paused_MentalBreak>一時停止: {0}が{1}</RimCord_Paused_MentalBreak>
-    <RimCord_Paused_SolarFlare>一時停止: 停電中 (太陽フレア)</RimCord_Paused_SolarFlare>
-    <RimCord_Paused_ToxicFallout>一時停止: ロックダウン (毒性粉塵)</RimCord_Paused_ToxicFallout>
-    <RimCord_Paused_Eclipse>一時停止: 暗闇の中 (日食)</RimCord_Paused_Eclipse>
-    <RimCord_Paused_Aurora>一時停止: オーロラを鑑賞</RimCord_Paused_Aurora>
-    <RimCord_Paused_HeatWave>一時停止: 冷却中 (熱波)</RimCord_Paused_HeatWave>
-    <RimCord_Paused_ColdSnap>一時停止: 暖房中 (寒波)</RimCord_Paused_ColdSnap>
-    <RimCord_Paused_VolcanicWinter>一時停止: 火山の冬</RimCord_Paused_VolcanicWinter>
-    <RimCord_Paused_Flashstorm>一時停止: 雷嵐接近</RimCord_Paused_Flashstorm>
-    <RimCord_Paused_OrbitalTrader>一時停止: 軌道商人と取引中</RimCord_Paused_OrbitalTrader>
-    <RimCord_Paused_CaravanTrader>一時停止: 取引を分析中</RimCord_Paused_CaravanTrader>
-    <RimCord_Paused_NightShift>一時停止: 夜勤</RimCord_Paused_NightShift>
-    <RimCord_Paused_Rain>一時停止: 嵐の天気</RimCord_Paused_Rain>
-    <RimCord_Paused_Snow>一時停止: 凍てつく荒野</RimCord_Paused_Snow>
-    <RimCord_Paused_Fog>一時停止: 視界不良</RimCord_Paused_Fog>
-    <RimCord_Paused_Peaceful>一時停止: 平和な生産</RimCord_Paused_Peaceful>
-    <RimCord_Paused_Condition_Generic>一時停止: {0}</RimCord_Paused_Condition_Generic>
+  <RimCord_Section_General>一般</RimCord_Section_General>
+  <RimCord_Section_Appearance>表示</RimCord_Section_Appearance>
+  <RimCord_Section_CustomPresence>カスタム表示</RimCord_Section_CustomPresence>
+  <RimCord_Section_Activities>活動</RimCord_Section_Activities>
+  <RimCord_Section_Events>イベント</RimCord_Section_Events>
+  <RimCord_Section_Dlcs>DLC</RimCord_Section_Dlcs>
+  <RimCord_Section_Population>人口</RimCord_Section_Population>
+  <RimCord_Section_Privacy>プライバシー</RimCord_Section_Privacy>
+  <RimCord_Section_Advanced>詳細設定</RimCord_Section_Advanced>
+  <RimCord_Section_Diagnostics>診断</RimCord_Section_Diagnostics>
+  <RimCord_Enabled>Discord Rich Presence を有効にする</RimCord_Enabled>
+  <RimCord_Enabled_Tip>メインスイッチです。オフにすると RimCord は Discord のステータスを消去します。</RimCord_Enabled_Tip>
+  <RimCord_Preset>プリセット</RimCord_Preset>
+  <RimCord_Preset_Confirm>{0} プリセットを適用しますか？現在のテンプレートは置き換えられます。</RimCord_Preset_Confirm>
+  <RimCord_Preset_Classic>クラシック</RimCord_Preset_Classic>
+  <RimCord_Preset_Minimal>ミニマル</RimCord_Preset_Minimal>
+  <RimCord_Preset_Detailed>詳細</RimCord_Preset_Detailed>
+  <RimCord_Preset_Immersive>没入</RimCord_Preset_Immersive>
+  <RimCord_Preset_Story>物語</RimCord_Preset_Story>
+  <RimCord_Preset_Statistics>統計</RimCord_Preset_Statistics>
+  <RimCord_Preset_Privacy>プライベート</RimCord_Preset_Privacy>
+  <RimCord_Preset_Custom>カスタム</RimCord_Preset_Custom>
+  <RimCord_Preset_Classic_Desc>RimCord 1.x のレイアウト：コロニー、日付、バイオーム、入植者数。</RimCord_Preset_Classic_Desc>
+  <RimCord_Preset_Minimal_Desc>現在の活動と日付だけ。</RimCord_Preset_Minimal_Desc>
+  <RimCord_Preset_Detailed_Desc>コロニー、日付、季節、気温、資産、ストーリーテラー。</RimCord_Preset_Detailed_Desc>
+  <RimCord_Preset_Immersive_Desc>入植者たちが今していることを、ゲームの言葉で。</RimCord_Preset_Immersive_Desc>
+  <RimCord_Preset_Story_Desc>生存日数と最新のイベントを物語風に。</RimCord_Preset_Story_Desc>
+  <RimCord_Preset_Statistics_Desc>数字：入植者、囚人、動物、資産、気分。</RimCord_Preset_Statistics_Desc>
+  <RimCord_Preset_Privacy_Desc>名前も数字もなし。何が起きているかの種類だけを表示します。</RimCord_Preset_Privacy_Desc>
+  <RimCord_Preset_Custom_Desc>自分のテンプレート。「カスタム表示」で編集します。</RimCord_Preset_Custom_Desc>
+  <RimCord_PauseDetection>一時停止中であることを表示</RimCord_PauseDetection>
+  <RimCord_PauseDetection_Tip>遅延の後、一時停止用テンプレートが使われます。</RimCord_PauseDetection_Tip>
+  <RimCord_PauseDelay>一時停止の遅延：{0} 秒</RimCord_PauseDelay>
+  <RimCord_Timestamps>経過時間</RimCord_Timestamps>
+  <RimCord_Timestamps_None>なし</RimCord_Timestamps_None>
+  <RimCord_Timestamps_SinceLaunch>ゲーム起動から</RimCord_Timestamps_SinceLaunch>
+  <RimCord_Timestamps_SinceColonyLoaded>コロニーの読み込みから</RimCord_Timestamps_SinceColonyLoaded>
+  <RimCord_Timestamps_ActivePlay>実プレイ時間（一時停止を除く）</RimCord_Timestamps_ActivePlay>
+  <RimCord_Timestamps_SinceActivity>現在の活動から</RimCord_Timestamps_SinceActivity>
+  <RimCord_Timestamps_SinceEvent>現在のイベントから</RimCord_Timestamps_SinceEvent>
+  <RimCord_Timestamps_None_Desc>Discord にタイマーを表示しません。</RimCord_Timestamps_None_Desc>
+  <RimCord_Timestamps_SinceLaunch_Desc>RimWorld の起動からカウントします。</RimCord_Timestamps_SinceLaunch_Desc>
+  <RimCord_Timestamps_SinceColonyLoaded_Desc>現在のセーブを読み込んだ時からカウントします。メニューでは起動時から。</RimCord_Timestamps_SinceColonyLoaded_Desc>
+  <RimCord_Timestamps_ActivePlay_Desc>現在のセーブで一時停止していない時間を数えます。一時停止中は非表示。</RimCord_Timestamps_ActivePlay_Desc>
+  <RimCord_Timestamps_SinceActivity_Desc>検出された活動が変わるとリセットされます。</RimCord_Timestamps_SinceActivity_Desc>
+  <RimCord_Timestamps_SinceEvent_Desc>イベントごとにリセット。イベントがなければコロニーの時間。</RimCord_Timestamps_SinceEvent_Desc>
+  <RimCord_MigratedNote>RimCord 1.x の設定はクラシックプリセットに変換されました。</RimCord_MigratedNote>
+  <RimCord_LargeImage>大きい画像</RimCord_LargeImage>
+  <RimCord_LargeImage_Auto>自動（イベント、活動、バイオーム）</RimCord_LargeImage_Auto>
+  <RimCord_LargeImage_Default>常に RimWorld のロゴ</RimCord_LargeImage_Default>
+  <RimCord_LargeImage_Custom>カスタム</RimCord_LargeImage_Custom>
+  <RimCord_SmallImage>小さい画像</RimCord_SmallImage>
+  <RimCord_SmallImage_Storyteller>ストーリーテラー</RimCord_SmallImage_Storyteller>
+  <RimCord_SmallImage_Activity>現在の活動</RimCord_SmallImage_Activity>
+  <RimCord_SmallImage_None>なし</RimCord_SmallImage_None>
+  <RimCord_SmallImage_Custom>カスタム</RimCord_SmallImage_Custom>
+  <RimCord_CustomImage>画像キーまたは URL</RimCord_CustomImage>
+  <RimCord_InvalidImage>RimCord の Discord アプリのアセットキー、または https:// の画像 URL を使ってください。</RimCord_InvalidImage>
+  <RimCord_ImageHelp>カスタム画像には、RimCord の Discord アプリにアップロードされたアセットキーか、公開された https:// リンクを使えます。</RimCord_ImageHelp>
+  <RimCord_ExtendedArtworkPending>イベント・バイオーム・季節の画像はまだアップロードされていないため、標準画像が使われます。</RimCord_ExtendedArtworkPending>
+  <RimCord_Buttons>ボタン</RimCord_Buttons>
+  <RimCord_ButtonEnabled>ボタン {0}</RimCord_ButtonEnabled>
+  <RimCord_ButtonLabel>ラベル</RimCord_ButtonLabel>
+  <RimCord_ButtonUrl>URL</RimCord_ButtonUrl>
+  <RimCord_InvalidUrl>URL は https:// または http:// で始まる必要があります。</RimCord_InvalidUrl>
+  <RimCord_ButtonsNote>Discord はボタンを他の人にだけ表示し、自分のプロフィールには表示しません。ラベルにはプレースホルダーを使えます。</RimCord_ButtonsNote>
+  <RimCord_DefaultButtonLabel>ライブを見る</RimCord_DefaultButtonLabel>
+  <RimCord_TemplateContext>状況</RimCord_TemplateContext>
+  <RimCord_TemplateContext_default>標準（ゲーム中）</RimCord_TemplateContext_default>
+  <RimCord_TemplateContext_paused>一時停止中</RimCord_TemplateContext_paused>
+  <RimCord_TemplateContext_menu>メインメニュー</RimCord_TemplateContext_menu>
+  <RimCord_TemplateContext_Event>イベント：{0}</RimCord_TemplateContext_Event>
+  <RimCord_TemplateContext_DefaultNote>他の状況に当てはまらないときにゲーム中で使われます。他の状況の空欄はここから引き継がれます。</RimCord_TemplateContext_DefaultNote>
+  <RimCord_TemplateContext_InheritNote>空欄は標準の状況から引き継がれます。</RimCord_TemplateContext_InheritNote>
+  <RimCord_Template_Details>詳細（1 行目）</RimCord_Template_Details>
+  <RimCord_Template_State>状態（2 行目）</RimCord_Template_State>
+  <RimCord_Template_LargeText>大きい画像のツールチップ</RimCord_Template_LargeText>
+  <RimCord_Template_SmallText>小さい画像のツールチップ</RimCord_Template_SmallText>
+  <RimCord_Template_Inherited>引き継ぎ：{0}</RimCord_Template_Inherited>
+  <RimCord_ResetContext>この状況をリセット</RimCord_ResetContext>
+  <RimCord_TemplateSyntax>書式：{colony} で値を挿入。{colony|faction} は値のある最初のものを使います。[ テキスト {wealth} ] は中のプレースホルダーが空なら消えます。括弧そのものは {{ }} や [[ ]] と書きます。</RimCord_TemplateSyntax>
+  <RimCord_Placeholders>プレースホルダー</RimCord_Placeholders>
+  <RimCord_Search>検索</RimCord_Search>
+  <RimCord_PlaceholderInsertHelp>プレースホルダーをクリックすると、最後に編集した欄に追加されます。クリップボードにもコピーされます。</RimCord_PlaceholderInsertHelp>
+  <RimCord_PhGroup_colony>コロニー</RimCord_PhGroup_colony>
+  <RimCord_PhGroup_population>人口</RimCord_PhGroup_population>
+  <RimCord_PhGroup_time>時間</RimCord_PhGroup_time>
+  <RimCord_PhGroup_world>世界</RimCord_PhGroup_world>
+  <RimCord_PhGroup_events>イベントと脅威</RimCord_PhGroup_events>
+  <RimCord_PhGroup_menu>メニュー</RimCord_PhGroup_menu>
+  <RimCord_PhGroup_dlc>DLC</RimCord_PhGroup_dlc>
+  <RimCord_Template_UnknownPlaceholder>不明なプレースホルダー：{0}</RimCord_Template_UnknownPlaceholder>
+  <RimCord_Template_InvalidName>無効なプレースホルダー名：{0}</RimCord_Template_InvalidName>
+  <RimCord_Template_TooLong>テンプレートが {0} 文字を超えています</RimCord_Template_TooLong>
+  <RimCord_Template_UnclosedBrace>{ が閉じられていません</RimCord_Template_UnclosedBrace>
+  <RimCord_Template_StrayBrace>} に対応する { がありません</RimCord_Template_StrayBrace>
+  <RimCord_Template_UnclosedBracket>[ が閉じられていません</RimCord_Template_UnclosedBracket>
+  <RimCord_Template_StrayBracket>] に対応する [ がありません</RimCord_Template_StrayBracket>
+  <RimCord_Template_TooDeep>[ ] の入れ子が多すぎます</RimCord_Template_TooDeep>
+  <RimCord_Ph_colony>コロニー（拠点）名</RimCord_Ph_colony>
+  <RimCord_Ph_faction>あなたの勢力名</RimCord_Ph_faction>
+  <RimCord_Ph_settlements>拠点の数</RimCord_Ph_settlements>
+  <RimCord_Ph_wealth>コロニーの資産</RimCord_Ph_wealth>
+  <RimCord_Ph_mood>入植者の平均気分（パーセント）</RimCord_Ph_mood>
+  <RimCord_Ph_mood_label>ラベル付きの平均気分</RimCord_Ph_mood_label>
+  <RimCord_Ph_research>現在の研究プロジェクト</RimCord_Ph_research>
+  <RimCord_Ph_research_progress>研究の進捗</RimCord_Ph_research_progress>
+  <RimCord_Ph_activity>検出されたコロニーの活動</RimCord_Ph_activity>
+  <RimCord_Ph_colonists>選択した範囲の入植者</RimCord_Ph_colonists>
+  <RimCord_Ph_total_colonists>勢力のすべての自由な入植者</RimCord_Ph_total_colonists>
+  <RimCord_Ph_caravan_colonists>キャラバンで移動中の入植者</RimCord_Ph_caravan_colonists>
+  <RimCord_Ph_prisoners>囚人</RimCord_Ph_prisoners>
+  <RimCord_Ph_slaves>奴隷</RimCord_Ph_slaves>
+  <RimCord_Ph_children>子供</RimCord_Ph_children>
+  <RimCord_Ph_animals>コロニーの動物</RimCord_Ph_animals>
+  <RimCord_Ph_mechanoids>コロニーのメカノイド</RimCord_Ph_mechanoids>
+  <RimCord_Ph_population>人口表示設定に従った人口テキスト</RimCord_Ph_population>
+  <RimCord_Ph_colonists_label>ラベル付きの入植者数</RimCord_Ph_colonists_label>
+  <RimCord_Ph_year>ゲーム内の年</RimCord_Ph_year>
+  <RimCord_Ph_year_label>ラベル付きの年</RimCord_Ph_year_label>
+  <RimCord_Ph_quadrum>四季</RimCord_Ph_quadrum>
+  <RimCord_Ph_season>季節</RimCord_Ph_season>
+  <RimCord_Ph_day>四季の日</RimCord_Ph_day>
+  <RimCord_Ph_days_survived>コロニー設立からの日数</RimCord_Ph_days_survived>
+  <RimCord_Ph_days_survived_label>ラベル付きの生存日数</RimCord_Ph_days_survived_label>
+  <RimCord_Ph_date>四季と年</RimCord_Ph_date>
+  <RimCord_Ph_biome>バイオーム</RimCord_Ph_biome>
+  <RimCord_Ph_temperature>屋外気温</RimCord_Ph_temperature>
+  <RimCord_Ph_weather>天候</RimCord_Ph_weather>
+  <RimCord_Ph_storyteller>ストーリーテラー</RimCord_Ph_storyteller>
+  <RimCord_Ph_difficulty>難易度</RimCord_Ph_difficulty>
+  <RimCord_Ph_status>プレイ中、一時停止中、メインメニュー</RimCord_Ph_status>
+  <RimCord_Ph_game_version>RimWorld のバージョン</RimCord_Ph_game_version>
+  <RimCord_Ph_event>現在のイベント</RimCord_Ph_event>
+  <RimCord_Ph_event_detail>イベントの追加情報</RimCord_Ph_event_detail>
+  <RimCord_Ph_event_count>イベントの繰り返し回数（×3 など）</RimCord_Ph_event_count>
+  <RimCord_Ph_hostiles>活動中の敵の数</RimCord_Ph_hostiles>
+  <RimCord_Ph_hostiles_label>ラベル付きの敵の数</RimCord_Ph_hostiles_label>
+  <RimCord_Ph_hostile_faction>攻撃してくる勢力</RimCord_Ph_hostile_faction>
+  <RimCord_Ph_wounded>ダウンまたは出血中の入植者</RimCord_Ph_wounded>
+  <RimCord_Ph_wounded_label>ラベル付きの負傷者数</RimCord_Ph_wounded_label>
+  <RimCord_Ph_paused_context>一時停止中のフレーバーテキスト</RimCord_Ph_paused_context>
+  <RimCord_Ph_caravan_members>移動中のキャラバンの入植者</RimCord_Ph_caravan_members>
+  <RimCord_Ph_caravan_members_label>ラベル付きのキャラバン入植者数</RimCord_Ph_caravan_members_label>
+  <RimCord_Ph_caravan_eta>キャラバンの到着予想</RimCord_Ph_caravan_eta>
+  <RimCord_Ph_ui_context>現在の画面（メインメニュー、ワールド作成など）</RimCord_Ph_ui_context>
+  <RimCord_Ph_menu_activity>メインメニューでしていること</RimCord_Ph_menu_activity>
+  <RimCord_Ph_mods>有効な MOD の数</RimCord_Ph_mods>
+  <RimCord_Ph_mods_label>ラベル付きの MOD 数</RimCord_Ph_mods_label>
+  <RimCord_Ph_dlcs>有効な DLC</RimCord_Ph_dlcs>
+  <RimCord_Ph_dlc_count>有効な DLC の数</RimCord_Ph_dlc_count>
+  <RimCord_Ph_royal_title>コロニー内で最も高い王族の称号</RimCord_Ph_royal_title>
+  <RimCord_Ph_ideoligion>主要なイデオロギー</RimCord_Ph_ideoligion>
+  <RimCord_Ph_xenotype>入植者で最も多いゼノタイプ</RimCord_Ph_xenotype>
+  <RimCord_Ph_monolith_level>虚空のモノリスのレベル</RimCord_Ph_monolith_level>
+  <RimCord_Ph_entities_contained>拘束台にいる存在</RimCord_Ph_entities_contained>
+  <RimCord_Ph_gravship>現在のマップにあるグラヴシップの名前</RimCord_Ph_gravship>
+  <RimCord_Ph_planet_layer>地表以外にいるときの宇宙レイヤー（軌道）</RimCord_Ph_planet_layer>
+  <RimCord_ActivitiesEnabled>コロニーの活動を検出</RimCord_ActivitiesEnabled>
+  <RimCord_ActivitiesEnabled_Tip>活動は {activity} プレースホルダーと活動画像に使われます。</RimCord_ActivitiesEnabled_Tip>
+  <RimCord_HeuristicActivities>推定の活動も含める</RimCord_HeuristicActivities>
+  <RimCord_HeuristicActivities_Tip>作業の活動は、起きている入植者の多くが何をしているかから推定します。診断では推定として表示されます。</RimCord_HeuristicActivities_Tip>
+  <RimCord_ActivityMinSeconds>活動の最短表示時間：{0} 秒</RimCord_ActivityMinSeconds>
+  <RimCord_ActivityCategory_Colony>コロニー生活（交易、来客、療養）</RimCord_ActivityCategory_Colony>
+  <RimCord_ActivityCategory_Work>作業（建設、研究、農業など）</RimCord_ActivityCategory_Work>
+  <RimCord_ActivityCategory_Military>戦闘</RimCord_ActivityCategory_Military>
+  <RimCord_ActivityCategory_Travel>移動（ワールドマップ、キャラバン、発射）</RimCord_ActivityCategory_Travel>
+  <RimCord_ActivityCategory_Interface>インターフェース</RimCord_ActivityCategory_Interface>
+  <RimCord_ActivityCategory_Dlc>DLC の活動</RimCord_ActivityCategory_Dlc>
+  <RimCord_CurrentActivity>現在の活動：{0}（{1}）</RimCord_CurrentActivity>
+  <RimCord_Heuristic>推定</RimCord_Heuristic>
+  <RimCord_Confirmed>確定</RimCord_Confirmed>
+  <RimCord_Activity_NewSettlement>新しい拠点を設立中</RimCord_Activity_NewSettlement>
+  <RimCord_Activity_ExpandingColony>コロニーを拡張中</RimCord_Activity_ExpandingColony>
+  <RimCord_Activity_ManagingColony>コロニーを運営中</RimCord_Activity_ManagingColony>
+  <RimCord_Activity_Recovering>負傷者を治療中</RimCord_Activity_Recovering>
+  <RimCord_Activity_Construction>建設中</RimCord_Activity_Construction>
+  <RimCord_Activity_Research>研究中</RimCord_Activity_Research>
+  <RimCord_Activity_Research_Project>{0} を研究中</RimCord_Activity_Research_Project>
+  <RimCord_Activity_Farming>農作業中</RimCord_Activity_Farming>
+  <RimCord_Activity_Crafting>製作中</RimCord_Activity_Crafting>
+  <RimCord_Activity_Mining>採掘中</RimCord_Activity_Mining>
+  <RimCord_Activity_Hunting>狩猟中</RimCord_Activity_Hunting>
+  <RimCord_Activity_Surgery>手術中</RimCord_Activity_Surgery>
+  <RimCord_Activity_ManagingPrisoners>囚人の世話中</RimCord_Activity_ManagingPrisoners>
+  <RimCord_Activity_HandlingAnimals>動物を調教中</RimCord_Activity_HandlingAnimals>
+  <RimCord_Activity_Trading>交易中</RimCord_Activity_Trading>
+  <RimCord_Activity_HostingVisitors>来客をもてなし中</RimCord_Activity_HostingVisitors>
+  <RimCord_Activity_Defending>コロニーを防衛中</RimCord_Activity_Defending>
+  <RimCord_Activity_Defending_Faction>{0} から防衛中</RimCord_Activity_Defending_Faction>
+  <RimCord_Activity_AttackingSettlement>拠点を攻撃中</RimCord_Activity_AttackingSettlement>
+  <RimCord_Activity_AttackingSettlement_Named>{0} を攻撃中</RimCord_Activity_AttackingSettlement_Named>
+  <RimCord_Activity_WorldMap>ワールドマップを閲覧中</RimCord_Activity_WorldMap>
+  <RimCord_Activity_Caravan>キャラバンで移動中</RimCord_Activity_Caravan>
+  <RimCord_Activity_LeavingPlanet>宇宙船を発射中</RimCord_Activity_LeavingPlanet>
+  <RimCord_Activity_Psycasting>サイキャスト中</RimCord_Activity_Psycasting>
+  <RimCord_Activity_Ritual>儀式を執り行い中</RimCord_Activity_Ritual>
+  <RimCord_Activity_Ritual_Named>儀式中：{0}</RimCord_Activity_Ritual_Named>
+  <RimCord_Activity_Conversion>イデオロギーへ改宗させ中</RimCord_Activity_Conversion>
+  <RimCord_Activity_GeneWork>遺伝子を扱い中</RimCord_Activity_GeneWork>
+  <RimCord_Activity_GeneExtraction>遺伝子を抽出中</RimCord_Activity_GeneExtraction>
+  <RimCord_Activity_GeneAssembly>ゼノジーンを組み立て中</RimCord_Activity_GeneAssembly>
+  <RimCord_Activity_GeneImplant>ゼノジャームを移植中</RimCord_Activity_GeneImplant>
+  <RimCord_Activity_Mechanitor>メカノイドを育成中</RimCord_Activity_Mechanitor>
+  <RimCord_Activity_AnomalyResearch>アノマリーを研究中</RimCord_Activity_AnomalyResearch>
+  <RimCord_Activity_Gravship>グラヴシップで飛行中</RimCord_Activity_Gravship>
+  <RimCord_Activity_GravshipConstruction>グラヴシップを建造中</RimCord_Activity_GravshipConstruction>
+  <RimCord_Activity_Orbit>軌道上</RimCord_Activity_Orbit>
+  <RimCord_Activity_Shuttle>シャトルで移動中</RimCord_Activity_Shuttle>
+  <RimCord_EventsEnabled>イベントと警告を表示</RimCord_EventsEnabled>
+  <RimCord_EventsEnabled_Tip>手紙、脅威、緊急事態は優先度順に表示されます。</RimCord_EventsEnabled_Tip>
+  <RimCord_EventMinSeconds>最短表示時間：{0} 秒</RimCord_EventMinSeconds>
+  <RimCord_EventMaxAge>これより古いイベントは破棄：{0} 秒</RimCord_EventMaxAge>
+  <RimCord_Priority>優先度：{0}</RimCord_Priority>
+  <RimCord_ResetPriorities>優先度をリセット</RimCord_ResetPriorities>
+  <RimCord_EventCategory_colony_destroyed>コロニー壊滅</RimCord_EventCategory_colony_destroyed>
+  <RimCord_EventCategory_raid>襲撃と脅威</RimCord_EventCategory_raid>
+  <RimCord_EventCategory_emergency>緊急事態（火災、飢餓、寒さ、病気など）</RimCord_EventCategory_emergency>
+  <RimCord_EventCategory_death>死亡</RimCord_EventCategory_death>
+  <RimCord_EventCategory_mentalbreak>精神崩壊</RimCord_EventCategory_mentalbreak>
+  <RimCord_EventCategory_arrival>到着（加入、出産、良い知らせ）</RimCord_EventCategory_arrival>
+  <RimCord_EventCategory_quest>クエスト</RimCord_EventCategory_quest>
+  <RimCord_EventCategory_condition>気象・状況（太陽フレア、有毒灰など）</RimCord_EventCategory_condition>
+  <RimCord_EventCategory_letter>その他の手紙</RimCord_EventCategory_letter>
+  <RimCord_EventGeneric_colony_destroyed>コロニーは陥落した</RimCord_EventGeneric_colony_destroyed>
+  <RimCord_EventGeneric_raid>攻撃を受けている</RimCord_EventGeneric_raid>
+  <RimCord_EventGeneric_emergency>緊急事態に対処中</RimCord_EventGeneric_emergency>
+  <RimCord_EventGeneric_death>喪に服している</RimCord_EventGeneric_death>
+  <RimCord_EventGeneric_mentalbreak>入植者が精神崩壊を起こした</RimCord_EventGeneric_mentalbreak>
+  <RimCord_EventGeneric_arrival>良い知らせ</RimCord_EventGeneric_arrival>
+  <RimCord_EventGeneric_quest>新しいクエスト</RimCord_EventGeneric_quest>
+  <RimCord_EventGeneric_condition>奇妙な状況</RimCord_EventGeneric_condition>
+  <RimCord_EventGeneric_letter>何かが起きた</RimCord_EventGeneric_letter>
+  <RimCord_Event_MentalBreak>{0}：{1}</RimCord_Event_MentalBreak>
+  <RimCord_Event_ColonyDestroyed>コロニーは陥落した</RimCord_Event_ColonyDestroyed>
+  <RimCord_Emergency_Manhunter>人間狩りの動物</RimCord_Emergency_Manhunter>
+  <RimCord_Emergency_Infestation>虫の巣</RimCord_Emergency_Infestation>
+  <RimCord_Emergency_Breach>収容違反</RimCord_Emergency_Breach>
+  <RimCord_Emergency_Fire>コロニーで火災</RimCord_Emergency_Fire>
+  <RimCord_Emergency_Starvation>入植者が飢えている</RimCord_Emergency_Starvation>
+  <RimCord_Emergency_FoodShortage>食料が尽きかけている</RimCord_Emergency_FoodShortage>
+  <RimCord_Emergency_Cold>極寒</RimCord_Emergency_Cold>
+  <RimCord_Emergency_Heat>猛暑</RimCord_Emergency_Heat>
+  <RimCord_Emergency_Disease>病気の流行</RimCord_Emergency_Disease>
+  <RimCord_Emergency_Injuries_One>入植者 {0} 人が重傷</RimCord_Emergency_Injuries_One>
+  <RimCord_Emergency_Injuries_Many>入植者 {0} 人が重傷</RimCord_Emergency_Injuries_Many>
+  <RimCord_Emergency_PrisonBreak>囚人の脱走</RimCord_Emergency_PrisonBreak>
+  <RimCord_Emergency_Power>電力不足</RimCord_Emergency_Power>
+  <RimCord_Dlc_Royalty>Royalty</RimCord_Dlc_Royalty>
+  <RimCord_Dlc_Ideology>Ideology</RimCord_Dlc_Ideology>
+  <RimCord_Dlc_Biotech>Biotech</RimCord_Dlc_Biotech>
+  <RimCord_Dlc_Anomaly>Anomaly</RimCord_Dlc_Anomaly>
+  <RimCord_Dlc_Odyssey>Odyssey</RimCord_Dlc_Odyssey>
+  <RimCord_Dlc_Royalty_Tip>王族の称号、サイキャスト、シャトル、儀式。</RimCord_Dlc_Royalty_Tip>
+  <RimCord_Dlc_Ideology_Tip>イデオロギー名、儀式、改宗。</RimCord_Dlc_Ideology_Tip>
+  <RimCord_Dlc_Biotech_Tip>ゼノタイプ、遺伝子作業、メカノイドの育成。</RimCord_Dlc_Biotech_Tip>
+  <RimCord_Dlc_Anomaly_Tip>モノリスのレベル、拘束中の存在、研究、収容違反。</RimCord_Dlc_Anomaly_Tip>
+  <RimCord_Dlc_Odyssey_Tip>グラヴシップの名前、飛行、軌道。</RimCord_Dlc_Odyssey_Tip>
+  <RimCord_Dlc_NotActive>このゲームでは無効</RimCord_Dlc_NotActive>
+  <RimCord_Dlc_Disabled>オフ</RimCord_Dlc_Disabled>
+  <RimCord_Dlc_Failed>エラーが続いたため停止（ログを参照）</RimCord_Dlc_Failed>
+  <RimCord_Dlc_Running>動作中</RimCord_Dlc_Running>
+  <RimCord_PopulationScope>入植者を数える範囲</RimCord_PopulationScope>
+  <RimCord_PopulationScope_CurrentMap>表示中のマップ</RimCord_PopulationScope_CurrentMap>
+  <RimCord_PopulationScope_CurrentSettlement>現在の拠点</RimCord_PopulationScope_CurrentSettlement>
+  <RimCord_PopulationScope_Faction>勢力全体（すべてのマップとキャラバン）</RimCord_PopulationScope_Faction>
+  <RimCord_PopulationScope_CurrentMap_Tip>表示中のマップにいるポーンだけ。</RimCord_PopulationScope_CurrentMap_Tip>
+  <RimCord_PopulationScope_CurrentSettlement_Tip>別のマップやワールドを見ていても、本拠地のマップ。</RimCord_PopulationScope_CurrentSettlement_Tip>
+  <RimCord_PopulationScope_Faction_Tip>すべてのマップ、キャラバン、輸送ポッド。各ポーンは一度だけ数えます。</RimCord_PopulationScope_Faction_Tip>
+  <RimCord_PopulationDisplay>人数の表示方法</RimCord_PopulationDisplay>
+  <RimCord_PopulationDisplay_Party>Discord のパーティー人数（2 / 7）</RimCord_PopulationDisplay_Party>
+  <RimCord_PopulationDisplay_Text>テキスト</RimCord_PopulationDisplay_Text>
+  <RimCord_PopulationDisplay_Both>両方</RimCord_PopulationDisplay_Both>
+  <RimCord_PopulationDisplay_Hidden>非表示</RimCord_PopulationDisplay_Hidden>
+  <RimCord_PopulationDisplay_Party_Tip>Discord が状態行の横に人数を表示します。</RimCord_PopulationDisplay_Party_Tip>
+  <RimCord_PopulationDisplay_Text_Tip>{population} プレースホルダーが「入植者 7 人」と表示します。</RimCord_PopulationDisplay_Text_Tip>
+  <RimCord_PopulationDisplay_Both_Tip>パーティー人数とテキスト。</RimCord_PopulationDisplay_Both_Tip>
+  <RimCord_PopulationDisplay_Hidden_Tip>入植者数を表示しません。</RimCord_PopulationDisplay_Hidden_Tip>
+  <RimCord_PopulationNote>囚人、奴隷、子供、動物、メカノイドにはそれぞれプレースホルダーがあります。</RimCord_PopulationNote>
+  <RimCord_Colonists>入植者</RimCord_Colonists>
+  <RimCord_ColonyLost>コロニー消滅</RimCord_ColonyLost>
+  <RimCord_Count_Colonists_One>入植者 {0} 人</RimCord_Count_Colonists_One>
+  <RimCord_Count_Colonists_Many>入植者 {0} 人</RimCord_Count_Colonists_Many>
+  <RimCord_Count_Days_One>{0} 日生存</RimCord_Count_Days_One>
+  <RimCord_Count_Days_Many>{0} 日生存</RimCord_Count_Days_Many>
+  <RimCord_Count_DaysRemaining_One>あと {0} 日</RimCord_Count_DaysRemaining_One>
+  <RimCord_Count_DaysRemaining_Many>あと {0} 日</RimCord_Count_DaysRemaining_Many>
+  <RimCord_Count_HoursRemaining_One>あと {0} 時間</RimCord_Count_HoursRemaining_One>
+  <RimCord_Count_HoursRemaining_Many>あと {0} 時間</RimCord_Count_HoursRemaining_Many>
+  <RimCord_Count_Hostiles_One>敵 {0} 体</RimCord_Count_Hostiles_One>
+  <RimCord_Count_Hostiles_Many>敵 {0} 体</RimCord_Count_Hostiles_Many>
+  <RimCord_Count_Mods_One>MOD {0} 個</RimCord_Count_Mods_One>
+  <RimCord_Count_Mods_Many>MOD {0} 個</RimCord_Count_Mods_Many>
+  <RimCord_Label_Year>{0} 年</RimCord_Label_Year>
+  <RimCord_Label_Date>{0} 年 {1}</RimCord_Label_Date>
+  <RimCord_Label_Mood>気分 {0}%</RimCord_Label_Mood>
+  <RimCord_Label_Wounded>負傷者 {0} 人</RimCord_Label_Wounded>
+  <RimCord_PrivacyMode_Normal>通常</RimCord_PrivacyMode_Normal>
+  <RimCord_PrivacyMode_Quick>クイックプライバシー</RimCord_PrivacyMode_Quick>
+  <RimCord_PrivacyMode_Generic>汎用表示のみ</RimCord_PrivacyMode_Generic>
+  <RimCord_PrivacyMode_Disabled>Rich Presence オフ</RimCord_PrivacyMode_Disabled>
+  <RimCord_PrivacyMode_Normal_Tip>下のスイッチで許可したものを表示します。</RimCord_PrivacyMode_Normal_Tip>
+  <RimCord_PrivacyMode_Quick_Tip>名前、資産、MOD 数、ボタンも非表示にします。</RimCord_PrivacyMode_Quick_Tip>
+  <RimCord_PrivacyMode_Generic_Tip>「RimWorld をプレイ中」だけ。</RimCord_PrivacyMode_Generic_Tip>
+  <RimCord_PrivacyMode_Disabled_Tip>Discord のステータスを消去します。</RimCord_PrivacyMode_Disabled_Tip>
+  <RimCord_AnonymizeNames>名前を隠さずに置き換える</RimCord_AnonymizeNames>
+  <RimCord_AnonymizeNames_Tip>本当の名前の代わりに「ある入植者」「コロニー」と表示します。</RimCord_AnonymizeNames_Tip>
+  <RimCord_PrivacyShow>Rich Presence で許可：</RimCord_PrivacyShow>
+  <RimCord_Privacy_HiddenByQuick>（クイックプライバシーで非表示）</RimCord_Privacy_HiddenByQuick>
+  <RimCord_Privacy_ColonyName>コロニー名</RimCord_Privacy_ColonyName>
+  <RimCord_Privacy_FactionName>勢力名とイデオロギー名</RimCord_Privacy_FactionName>
+  <RimCord_Privacy_PawnNames>入植者の名前</RimCord_Privacy_PawnNames>
+  <RimCord_Privacy_Population>人口の数字</RimCord_Privacy_Population>
+  <RimCord_Privacy_Wealth>資産</RimCord_Privacy_Wealth>
+  <RimCord_Privacy_Biome>バイオーム</RimCord_Privacy_Biome>
+  <RimCord_Privacy_Temperature>気温と天候</RimCord_Privacy_Temperature>
+  <RimCord_Privacy_Storyteller>ストーリーテラー</RimCord_Privacy_Storyteller>
+  <RimCord_Privacy_Difficulty>難易度</RimCord_Privacy_Difficulty>
+  <RimCord_Privacy_ModCount>MOD 数</RimCord_Privacy_ModCount>
+  <RimCord_Privacy_Dlc>DLC 一覧</RimCord_Privacy_Dlc>
+  <RimCord_Privacy_Activity>活動</RimCord_Privacy_Activity>
+  <RimCord_Privacy_Events>イベント</RimCord_Privacy_Events>
+  <RimCord_Privacy_SessionTime>経過時間</RimCord_Privacy_SessionTime>
+  <RimCord_Privacy_Buttons>ボタン</RimCord_Privacy_Buttons>
+  <RimCord_PrivacyNote>これらのルールはテキスト、ツールチップ、ボタン、パーティー人数、タイマーなどすべてに適用され、カスタムテンプレートも例外ではありません。</RimCord_PrivacyNote>
+  <RimCord_Anon_ColonyName>コロニー</RimCord_Anon_ColonyName>
+  <RimCord_Anon_FactionName>ある勢力</RimCord_Anon_FactionName>
+  <RimCord_Anon_PawnNames>ある入植者</RimCord_Anon_PawnNames>
+  <RimCord_UpdateSpacing>更新の最短間隔：{0} 秒</RimCord_UpdateSpacing>
+  <RimCord_UpdateSpacing_Tip>Discord は 20 秒あたり約 5 回の更新を受け付けます。値を大きくすると送信が減ります。</RimCord_UpdateSpacing_Tip>
+  <RimCord_AllowUnofficialClients>非公式の Discord クライアントを許可</RimCord_AllowUnofficialClients>
+  <RimCord_AllowUnofficialClients_Tip>Windows では、RimCord は Discord、Discord Canary、Discord PTB のパイプにだけ接続します。arRPC など他のクライアントを使う場合はオンにしてください。</RimCord_AllowUnofficialClients_Tip>
+  <RimCord_VerboseLogging>詳細ログ</RimCord_VerboseLogging>
+  <RimCord_VerboseLogging_Tip>接続の詳細を RimWorld のログに書き込みます。</RimCord_VerboseLogging_Tip>
+  <RimCord_ImportExport>インポートとエクスポート</RimCord_ImportExport>
+  <RimCord_ExportClipboard>設定をクリップボードにコピー</RimCord_ExportClipboard>
+  <RimCord_ImportClipboard>クリップボードから設定を貼り付け</RimCord_ImportClipboard>
+  <RimCord_ExportFile>設定をファイルに保存</RimCord_ExportFile>
+  <RimCord_ImportFile>ファイルから設定を読み込む</RimCord_ImportFile>
+  <RimCord_ImportFileNote>ファイル：{0}</RimCord_ImportFileNote>
+  <RimCord_Exported>設定をクリップボードにコピーしました。</RimCord_Exported>
+  <RimCord_ExportedFile>設定を保存しました：{0}</RimCord_ExportedFile>
+  <RimCord_Imported>設定をインポートしました。</RimCord_Imported>
+  <RimCord_Import_Confirm>RimCord のすべての設定をインポートした内容で置き換えますか？</RimCord_Import_Confirm>
+  <RimCord_Import_Empty>インポートするものがありません。</RimCord_Import_Empty>
+  <RimCord_Import_InvalidJson>有効な RimCord の設定データではありません。</RimCord_Import_InvalidJson>
+  <RimCord_Import_WrongFormat>RimCord 2 の設定エクスポートではありません。</RimCord_Import_WrongFormat>
+  <RimCord_Import_NewerVersion>この設定は新しいバージョンの RimCord のものです。インポートするには RimCord を更新してください。</RimCord_Import_NewerVersion>
+  <RimCord_Import_TooLarge>設定ファイルが大きすぎます。</RimCord_Import_TooLarge>
+  <RimCord_FileError>ファイルにアクセスできません：{0}</RimCord_FileError>
+  <RimCord_FileMissing>ファイルが見つかりません：{0}</RimCord_FileMissing>
+  <RimCord_ResetAll>すべての設定をリセット</RimCord_ResetAll>
+  <RimCord_ResetAll_Confirm>RimCord のすべての設定を初期値に戻しますか？元に戻せません。</RimCord_ResetAll_Confirm>
+  <RimCord_Preview_Title>プレビュー（Discord には送信されません）</RimCord_Preview_Title>
+  <RimCord_Preview_Live>現在のゲーム</RimCord_Preview_Live>
+  <RimCord_Preview_Scenario_Raid>襲撃</RimCord_Preview_Scenario_Raid>
+  <RimCord_Preview_Scenario_Research>研究</RimCord_Preview_Scenario_Research>
+  <RimCord_Preview_Scenario_Winter>厳冬</RimCord_Preview_Scenario_Winter>
+  <RimCord_Preview_Scenario_Caravan>キャラバン</RimCord_Preview_Scenario_Caravan>
+  <RimCord_Preview_Scenario_Paused>一時停止中</RimCord_Preview_Scenario_Paused>
+  <RimCord_Preview_Scenario_MainMenu>メインメニュー</RimCord_Preview_Scenario_MainMenu>
+  <RimCord_Preview_Scenario_Gravship>グラヴシップ</RimCord_Preview_Scenario_Gravship>
+  <RimCord_Preview_Cleared>Rich Presence はオフです</RimCord_Preview_Cleared>
+  <RimCord_Preview_Party>（{0} / {1}）</RimCord_Preview_Party>
+  <RimCord_Preview_Elapsed>{0} 経過</RimCord_Preview_Elapsed>
+  <RimCord_Preview_Context>状況：{0}</RimCord_Preview_Context>
+  <RimCord_Preview_Quadrum>ジュガスト</RimCord_Preview_Quadrum>
+  <RimCord_Preview_Season>夏</RimCord_Preview_Season>
+  <RimCord_Preview_Winter>冬</RimCord_Preview_Winter>
+  <RimCord_Preview_Biome>温帯林</RimCord_Preview_Biome>
+  <RimCord_Preview_Weather>晴れ</RimCord_Preview_Weather>
+  <RimCord_Preview_Difficulty>生き残りをかけて</RimCord_Preview_Difficulty>
+  <RimCord_Preview_Research>マイクロエレクトロニクス</RimCord_Preview_Research>
+  <RimCord_Preview_Faction>ブラッドファング略奪団</RimCord_Preview_Faction>
+  <RimCord_Preview_Orbit>軌道</RimCord_Preview_Orbit>
+  <RimCord_Status_Playing>RimWorld をプレイ中</RimCord_Status_Playing>
+  <RimCord_Status_PlayingRimWorld>RimWorld をプレイ中</RimCord_Status_PlayingRimWorld>
+  <RimCord_Status_Paused>一時停止中</RimCord_Status_Paused>
+  <RimCord_MainMenu>メインメニュー</RimCord_MainMenu>
+  <RimCord_BrowsingMods>MOD と設定を閲覧中</RimCord_BrowsingMods>
+  <RimCord_Ui_None>RimWorld</RimCord_Ui_None>
+  <RimCord_Ui_MainMenu>メインメニュー</RimCord_Ui_MainMenu>
+  <RimCord_Ui_ModsConfig>MOD を管理中</RimCord_Ui_ModsConfig>
+  <RimCord_Ui_Loading>読み込み中</RimCord_Ui_Loading>
+  <RimCord_Ui_CreatingWorld>ワールドを作成中</RimCord_Ui_CreatingWorld>
+  <RimCord_Ui_SelectingSite>着陸地点を選択中</RimCord_Ui_SelectingSite>
+  <RimCord_Ui_CreatingColonists>入植者を選択中</RimCord_Ui_CreatingColonists>
+  <RimCord_Ui_StartingColony>新しいコロニーを開始中</RimCord_Ui_StartingColony>
+  <RimCord_Ui_InGame>ゲーム中</RimCord_Ui_InGame>
+  <RimCord_Ui_GameOver>ゲームオーバー</RimCord_Ui_GameOver>
+  <RimCord_Paused_Planning>計画中</RimCord_Paused_Planning>
+  <RimCord_Paused_Raid_Assault>一時停止：反撃を計画中</RimCord_Paused_Raid_Assault>
+  <RimCord_Paused_Raid_Sappers>一時停止：キルボックスを無視された</RimCord_Paused_Raid_Sappers>
+  <RimCord_Paused_Raid_Siege>一時停止：迫撃砲を持ってきた</RimCord_Paused_Raid_Siege>
+  <RimCord_Paused_Raid_Mechanoid>一時停止：メカノイドの脅威</RimCord_Paused_Raid_Mechanoid>
+  <RimCord_Paused_SolarFlare>一時停止：電力なし（太陽フレア）</RimCord_Paused_SolarFlare>
+  <RimCord_Paused_ToxicFallout>一時停止：籠城中（有毒灰）</RimCord_Paused_ToxicFallout>
+  <RimCord_Paused_Eclipse>一時停止：暗闇の中（日食）</RimCord_Paused_Eclipse>
+  <RimCord_Paused_Aurora>一時停止：オーロラを眺め中</RimCord_Paused_Aurora>
+  <RimCord_Paused_HeatWave>一時停止：涼み中（熱波）</RimCord_Paused_HeatWave>
+  <RimCord_Paused_ColdSnap>一時停止：暖を取り中（寒波）</RimCord_Paused_ColdSnap>
+  <RimCord_Paused_VolcanicWinter>一時停止：火山の冬</RimCord_Paused_VolcanicWinter>
+  <RimCord_Paused_Flashstorm>一時停止：雷嵐が接近中</RimCord_Paused_Flashstorm>
+  <RimCord_Paused_OrbitalTrader>一時停止：軌道商人と値切り中</RimCord_Paused_OrbitalTrader>
+  <RimCord_Paused_NightShift>一時停止：夜勤</RimCord_Paused_NightShift>
+  <RimCord_Paused_Rain>一時停止：荒天</RimCord_Paused_Rain>
+  <RimCord_Paused_Snow>一時停止：凍てつく荒野</RimCord_Paused_Snow>
+  <RimCord_Paused_Condition_Generic>一時停止：{0}</RimCord_Paused_Condition_Generic>
+  <RimCord_Diag_NotRunning>RimCord が動作していません。起動エラーがないかログを確認してください。</RimCord_Diag_NotRunning>
+  <RimCord_Diag_State>Discord との接続：{0}</RimCord_Diag_State>
+  <RimCord_Diag_Transport>接続方式：{0}（{1}）</RimCord_Diag_Transport>
+  <RimCord_Diag_LastAttempt>最後の接続試行：{0}</RimCord_Diag_LastAttempt>
+  <RimCord_Diag_LastConnected>接続：{0}</RimCord_Diag_LastConnected>
+  <RimCord_Diag_LastSend>最後に送信した更新：{0}</RimCord_Diag_LastSend>
+  <RimCord_Diag_LastAck>Discord が最後に確認した更新：{0}</RimCord_Diag_LastAck>
+  <RimCord_Diag_NextSend>次に送信できる時刻：{0}</RimCord_Diag_NextSend>
+  <RimCord_Diag_NextReconnect>次の再接続：{0}</RimCord_Diag_NextReconnect>
+  <RimCord_Diag_Reconnects>連続失敗回数：{0}</RimCord_Diag_Reconnects>
+  <RimCord_Diag_LastError>最後のエラー：{0}</RimCord_Diag_LastError>
+  <RimCord_Diag_Context>画面：{0}、テンプレートの状況：{1}</RimCord_Diag_Context>
+  <RimCord_Diag_Activity>活動：{0}（{1}）</RimCord_Diag_Activity>
+  <RimCord_Diag_Event>イベント：{0}、待機中：{1}</RimCord_Diag_Event>
+  <RimCord_Diag_Versions>RimCord {0}、RimWorld {1}、{2}</RimCord_Diag_Versions>
+  <RimCord_Diag_OtherRpcMod>別の Discord 用 MOD が有効です：{0}。2 つの MOD が互いのステータスを上書きすることがあります。</RimCord_Diag_OtherRpcMod>
+  <RimCord_Diag_Never>なし</RimCord_Diag_Never>
+  <RimCord_Diag_Now>今</RimCord_Diag_Now>
+  <RimCord_Diag_SecondsAgo>{0} 秒前</RimCord_Diag_SecondsAgo>
+  <RimCord_Diag_InSeconds>{0} 秒後</RimCord_Diag_InSeconds>
+  <RimCord_Diag_Reconnect>再接続</RimCord_Diag_Reconnect>
+  <RimCord_Diag_Refresh>再送信</RimCord_Diag_Refresh>
+  <RimCord_Diag_ClearEvents>イベントを消去</RimCord_Diag_ClearEvents>
+  <RimCord_Diag_Copy>レポートをコピー</RimCord_Diag_Copy>
+  <RimCord_Diag_Copied>診断をクリップボードにコピーしました。</RimCord_Diag_Copied>
+  <RimCord_Diag_Payload>最後に送信したデータ</RimCord_Diag_Payload>
+  <RimCord_Diag_PayloadNote>プライバシールール適用後に Discord へ送信した内容そのものです。</RimCord_Diag_PayloadNote>
+  <RimCord_Diag_None>なし</RimCord_Diag_None>
+  <RimCord_Diag_Performance>パフォーマンス</RimCord_Diag_Performance>
+  <RimCord_Diag_ResetPerf>計測をリセット</RimCord_Diag_ResetPerf>
+  <RimCord_Diag_Events>イベントキュー</RimCord_Diag_Events>
+  <RimCord_Diag_Recent>最近終了したもの：</RimCord_Diag_Recent>
+  <RimCord_IpcState_Stopped>停止</RimCord_IpcState_Stopped>
+  <RimCord_IpcState_Disconnected>未接続</RimCord_IpcState_Disconnected>
+  <RimCord_IpcState_Connecting>接続中</RimCord_IpcState_Connecting>
+  <RimCord_IpcState_Connected>接続済み</RimCord_IpcState_Connected>
+  <!-- Integrations (public API) -->
+  <RimCord_Section_Integrations>連携</RimCord_Section_Integrations>
+  <RimCord_Int_Intro>ほかのMODは RimCord の API を通じて、イベント、アクティビティ、プレースホルダーをあなたのステータスに追加できます。ほかの項目と同じく、プライバシー設定と RimCord の送信間隔の制限が適用されます。</RimCord_Int_Intro>
+  <RimCord_Int_Master>ほかのMODによるステータスへの追加を許可する</RimCord_Int_Master>
+  <RimCord_Int_Master_Tip>オフ：下の連携はすべて無視され、追加された内容は消えます。</RimCord_Int_Master_Tip>
+  <RimCord_Int_None>RimCord API に登録したMODはまだありません。</RimCord_Int_None>
+  <RimCord_Int_Api>API バージョン {0}</RimCord_Int_Api>
+  <RimCord_Int_Enabled>有効</RimCord_Int_Enabled>
+  <RimCord_Int_Enabled_Tip>オフ：このMODのイベント、アクティビティ、プレースホルダーをすぐに取り除きます。</RimCord_Int_Enabled_Tip>
+  <RimCord_Int_Events>イベント</RimCord_Int_Events>
+  <RimCord_Int_Activities>アクティビティ</RimCord_Int_Activities>
+  <RimCord_Int_Placeholders>プレースホルダー</RimCord_Int_Placeholders>
+  <RimCord_Int_Artwork>外部の画像 URL を許可する</RimCord_Int_Artwork>
+  <RimCord_Int_Artwork_Tip>オフ：RimCord が Discord にアップロードした画像だけを表示します。オン：このMODは https の画像リンクも指定できます。RimCord は読み込めるかどうかを確認しません。</RimCord_Int_Artwork_Tip>
+  <RimCord_Int_Priority>優先度のずれ：{0}</RimCord_Int_Priority>
+  <RimCord_Int_Priority_Tip>このMODのイベントとアクティビティの優先度に加算されます。襲撃や緊急事態より上にはなりません。</RimCord_Int_Priority_Tip>
+  <RimCord_Int_Reset>このMODの設定をリセット</RimCord_Int_Reset>
+  <RimCord_Int_Resume>再開</RimCord_Int_Resume>
+  <RimCord_Int_Status>状態：{0}</RimCord_Int_Status>
+  <RimCord_Int_Status_Active>動作中</RimCord_Int_Status_Active>
+  <RimCord_Int_Status_Disabled>オフ</RimCord_Int_Status_Disabled>
+  <RimCord_Int_Status_Suspended>エラーが続いたため停止中</RimCord_Int_Status_Suspended>
+  <RimCord_Int_Status_Incompatible>API {0} が必要です（RimCord は {1}）</RimCord_Int_Status_Incompatible>
+  <RimCord_Int_Summary>進行中イベント {0}、アクティビティ提供 {1}、プレースホルダー {2}、画像 {3}</RimCord_Int_Summary>
+  <RimCord_Int_Package>パッケージ {0}、バージョン {1}</RimCord_Int_Package>
+  <RimCord_Int_LastError>直近のエラー：{0}</RimCord_Int_LastError>
+  <RimCord_PhGroup_external>ほかのMOD</RimCord_PhGroup_external>
 </LanguageData>

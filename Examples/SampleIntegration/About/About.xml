@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <name>RimCord Sample Integration</name>
+    <author>Example</author>
+    <description>A small example of a mod that uses the RimCord API: a placeholder, an activity and an event. For developers. See docs/IntegrationGuide.md in the RimCord repository.</description>
+    <packageId>example.rimcord.sample</packageId>
+    <modVersion>1.0.0</modVersion>
+    <supportedVersions>
+        <li>1.6</li>
+        <li>1.7</li>
+    </supportedVersions>
+    <modDependencies>
+        <li>
+            <packageId>Yvrie.rimcord</packageId>
+            <displayName>RimCord - Discord Rich Presence</displayName>
+        </li>
+    </modDependencies>
+    <loadAfter>
+        <li>Yvrie.rimcord</li>
+    </loadAfter>
+</ModMetaData>

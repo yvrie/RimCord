@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Build per game version: dotnet build -c Release -p:RimWorldVersion=1.7 (or 1.6).
+       Uses RimCord.dll from the mod folder. -->
+  <PropertyGroup>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>disable</Nullable>
+    <AssemblyName>SampleIntegration</AssemblyName>
+    <RootNamespace>SampleIntegration</RootNamespace>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <DebugType>none</DebugType>
+    <OutputPath>$(RimWorldVersion)\Assemblies\</OutputPath>
+    <IntermediateOutputPath>obj\$(RimWorldVersion)\$(Configuration)\</IntermediateOutputPath>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(RimWorldVersion)' == '1.6'">
+    <KrafsRefVersion>1.6.4871</KrafsRefVersion>
+    <TargetFramework>net472</TargetFramework>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(RimWorldVersion)' == '1.7'">
+    <KrafsRefVersion>1.7.5026-unstable</KrafsRefVersion>
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Krafs.Rimworld.Ref" Version="$(KrafsRefVersion)" ExcludeAssets="runtime" PrivateAssets="all" />
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" Condition="'$(TargetFramework)' == 'net472'" />
+    <!-- Private=false: RimWorld loads RimCord's own copy, never a second one next to this mod. -->
+    <Reference Include="RimCord">
+      <HintPath>..\..\$(RimWorldVersion)\Assemblies\RimCord.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

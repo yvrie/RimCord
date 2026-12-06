@@ -1,124 +1,43 @@
-<?xml version="1.0" encoding="utf-8"?>
-<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
-  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Build per game version: dotnet build -p:RimWorldVersion=1.6 (or 1.7). -->
   <PropertyGroup>
-    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
-    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
-    <ProjectGuid>{A1B2C3D4-E5F6-7890-ABCD-EF1234567890}</ProjectGuid>
-    <OutputType>Library</OutputType>
-    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>disable</Nullable>
     <RootNamespace>RimCord</RootNamespace>
     <AssemblyName>RimCord</AssemblyName>
-    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
-    <FileAlignment>512</FileAlignment>
-    <LangVersion>9.0</LangVersion>
     <Deterministic>true</Deterministic>
-  </PropertyGroup>
-  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
-    <DebugSymbols>true</DebugSymbols>
-    <DebugType>full</DebugType>
-    <Optimize>false</Optimize>
-    <OutputPath>..\..\Assemblies\</OutputPath>
-    <DefineConstants>DEBUG;TRACE</DefineConstants>
-    <ErrorReport>prompt</ErrorReport>
-    <WarningLevel>4</WarningLevel>
-  </PropertyGroup>
-  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
-    <DebugSymbols>false</DebugSymbols>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <DebugType>none</DebugType>
-    <Optimize>true</Optimize>
-    <OutputPath>..\..\Assemblies\</OutputPath>
-    <DefineConstants>TRACE</DefineConstants>
-    <ErrorReport>prompt</ErrorReport>
-    <WarningLevel>4</WarningLevel>
+    <OutputPath>..\..\$(RimWorldVersion)\Assemblies\</OutputPath>
+    <IntermediateOutputPath>obj\$(RimWorldVersion)\$(Configuration)\</IntermediateOutputPath>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
   </PropertyGroup>
-  <PropertyGroup>
-    <RimWorldManagedDir Condition="'$(RimWorldManagedDir)' == '' and '$(RIMWORLD_MANAGED_DIR)' != ''">$(RIMWORLD_MANAGED_DIR)</RimWorldManagedDir>
+
+  <PropertyGroup Condition="'$(RimWorldVersion)' == '1.6'">
+    <DefineConstants>$(DefineConstants);RW16</DefineConstants>
+    <KrafsRefVersion>1.6.4871</KrafsRefVersion>
+    <TargetFramework>net472</TargetFramework>
+    <HarmonyRefVersion>2.4.3</HarmonyRefVersion>
   </PropertyGroup>
+  <PropertyGroup Condition="'$(RimWorldVersion)' == '1.7'">
+    <DefineConstants>$(DefineConstants);RW17</DefineConstants>
+    <KrafsRefVersion>1.7.5026-unstable</KrafsRefVersion>
+    <!-- RimWorld 1.7 runs on .NET 10 (Waylith runtime), not Unity Mono. -->
+    <TargetFramework>net10.0</TargetFramework>
+    <HarmonyRefVersion>3.0.0-rc.10</HarmonyRefVersion>
+  </PropertyGroup>
+
   <ItemGroup>
-    <Reference Include="0Harmony">
-      <HintPath>$(NuGetPackageRoot)lib.harmony.ref\2.4.2\ref\netstandard2.0\0Harmony.dll</HintPath>
-      <Private>false</Private>
-    </Reference>
-    <Reference Include="Assembly-CSharp">
-      <HintPath>$(RimWorldManagedDir)\Assembly-CSharp.dll</HintPath>
-      <Private>false</Private>
-    </Reference>
-    <Reference Include="UnityEngine.CoreModule">
-      <HintPath>$(RimWorldManagedDir)\UnityEngine.CoreModule.dll</HintPath>
-      <Private>false</Private>
-    </Reference>
-    <Reference Include="UnityEngine.IMGUIModule">
-      <HintPath>$(RimWorldManagedDir)\UnityEngine.IMGUIModule.dll</HintPath>
-      <Private>false</Private>
-    </Reference>
-    <Reference Include="UnityEngine.TextRenderingModule">
-      <HintPath>$(RimWorldManagedDir)\UnityEngine.TextRenderingModule.dll</HintPath>
-      <Private>false</Private>
-    </Reference>
-    <Reference Include="UnityEngine">
-      <HintPath>$(RimWorldManagedDir)\UnityEngine.dll</HintPath>
-      <Private>false</Private>
-    </Reference>
-    <Reference Include="netstandard">
-      <HintPath>$(RimWorldManagedDir)\netstandard.dll</HintPath>
-      <Private>false</Private>
-    </Reference>
-    <Reference Include="System"><Private>False</Private></Reference>
-    <Reference Include="System.Core"><Private>False</Private></Reference>
-    <Reference Include="System.Xml.Linq"><Private>False</Private></Reference>
-    <Reference Include="System.Data.DataSetExtensions"><Private>False</Private></Reference>
-    <Reference Include="System.Data"><Private>False</Private></Reference>
-    <Reference Include="System.Net.Http"><Private>False</Private></Reference>
-    <Reference Include="System.Xml"><Private>False</Private></Reference>
-    <Reference Include="System.IO.Compression"><Private>False</Private></Reference>
+    <PackageReference Include="Krafs.Rimworld.Ref" Version="$(KrafsRefVersion)" ExcludeAssets="runtime" PrivateAssets="all" />
+    <PackageReference Include="Lib.Harmony.Ref" Version="$(HarmonyRefVersion)" ExcludeAssets="runtime" PrivateAssets="all" />
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" Condition="'$(TargetFramework)' == 'net472'" />
   </ItemGroup>
+
   <ItemGroup>
-    <PackageReference Include="Lib.Harmony.Ref" Version="2.4.2">
-      <PrivateAssets>all</PrivateAssets>
-    </PackageReference>
+    <Compile Include="..\RimCord.Core\**\*.cs" LinkBase="Core" />
+    <Compile Remove="obj\**" />
   </ItemGroup>
-  <ItemGroup>
-    <Compile Include="DiscordIPC.cs" />
-    <Compile Include="PresenceTextBuilder.cs" />
-    <Compile Include="PresenceManager.cs" />
-    <Compile Include="RimCordMod.cs" />
-    <Compile Include="GameState\ColonyInfo.cs" />
-    <Compile Include="GameState\WorldInfo.cs" />
-    <Compile Include="GameState\ActivityDetector.cs" />
-    <Compile Include="GameState\RaidTracker.cs" />
-    <Compile Include="GameState\MentalBreakTracker.cs" />
-    <Compile Include="GameState\GameConditionInfo.cs" />
-    <Compile Include="GameState\LetterEventTracker.cs" />
-    <Compile Include="GameState\PresenceEventQueue.cs" />
-    <Compile Include="GameState\StorytellerInfo.cs" />
-    <Compile Include="GameState\TextUtil.cs" />
-    <Compile Include="GameState\PausedContextBuilder.cs" />
-    <Compile Include="Settings\RimCordSettings.cs" />
-    <Compile Include="HarmonyPatches\GameTickPatch.cs" />
-    <Compile Include="HarmonyPatches\RaidIncidentPatch.cs" />
-    <Compile Include="HarmonyPatches\MainMenuPatch.cs" />
-    <Compile Include="HarmonyPatches\RootShutdownPatch.cs" />
-    <Compile Include="HarmonyPatches\PauseTogglePatch.cs" />
-    <Compile Include="HarmonyPatches\RealtimePresencePatch.cs" />
-    <Compile Include="HarmonyPatches\MentalStatePatch.cs" />
-    <Compile Include="RimCordLogger.cs" />
-    <Compile Include="Properties\AssemblyInfo.cs" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="..\..\README.md">
-      <Link>README.md</Link>
-    </None>
-  </ItemGroup>
-  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
-  <Target Name="ValidateRimWorldManagedDir" BeforeTargets="ResolveReferences">
-    <Error Condition="'$(RimWorldManagedDir)' == ''" Text="Set RimWorldManagedDir or RIMWORLD_MANAGED_DIR to RimWorldWin64_Data\Managed." />
-    <Error Condition="!Exists('$(RimWorldManagedDir)\Assembly-CSharp.dll')" Text="RimWorldManagedDir does not contain Assembly-CSharp.dll." />
-  </Target>
-  <Target Name="CleanOutputDir" AfterTargets="Build">
-    <ItemGroup>
-      <OutputFilesToDelete Include="$(OutputPath)*" Exclude="$(OutputPath)RimCord.dll" />
-    </ItemGroup>
-    <Delete Files="@(OutputFilesToDelete)" />
-  </Target>
 </Project>

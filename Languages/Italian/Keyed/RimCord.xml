@@ -1,109 +1,474 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-    <!-- Settings -->
-    <RimCord_Settings_Section_Status>Visualizzazione stato</RimCord_Settings_Section_Status>
-    <RimCord_Settings_Section_MainMenu>Menu principale</RimCord_Settings_Section_MainMenu>
-    <RimCord_Settings_Section_Events>Eventi e avvisi</RimCord_Settings_Section_Events>
-    <RimCord_Settings_Section_Button>Pulsante personalizzato</RimCord_Settings_Section_Button>
-    <RimCord_Settings_Header>Impostazioni RimCord</RimCord_Settings_Header>
-    <RimCord_Settings_HeaderDesc>Configura l'integrazione Discord Rich Presence per RimWorld</RimCord_Settings_HeaderDesc>
-
-    <RimCord_EnableRichPresence>Abilita Rich Presence</RimCord_EnableRichPresence>
-    <RimCord_EnableRichPresenceDesc>Interruttore principale per l'integrazione Discord Rich Presence</RimCord_EnableRichPresenceDesc>
-
-    <RimCord_ShowColonyName>Mostra nome colonia</RimCord_ShowColonyName>
-    <RimCord_ShowColonyNameDesc>Visualizza il nome della tua colonia nello stato Discord</RimCord_ShowColonyNameDesc>
-
-    <RimCord_ShowColonistCount>Mostra numero coloni</RimCord_ShowColonistCount>
-    <RimCord_ShowColonistCountDesc>Visualizza il numero attuale di coloni</RimCord_ShowColonistCountDesc>
-    <RimCord_ShowInGameYear>Mostra anno di gioco</RimCord_ShowInGameYear>
-    <RimCord_ShowInGameYearDesc>Mostra l'anno di gioco attuale nello stato Discord</RimCord_ShowInGameYearDesc>
-    <RimCord_ShowInGameQuadrum>Mostra quadrum/mese</RimCord_ShowInGameQuadrum>
-    <RimCord_ShowInGameQuadrumDesc>Mostra il quadrum o mese attuale nello stato Discord</RimCord_ShowInGameQuadrumDesc>
-
-
-    <RimCord_EnablePauseDetection>Rileva stato di pausa</RimCord_EnablePauseDetection>
-    <RimCord_EnablePauseDetectionDesc>Mostra lo stato in pausa su Discord quando il gioco è in pausa</RimCord_EnablePauseDetectionDesc>
-    <RimCord_PauseDisplayDelaySeconds>Ritardo visualizzazione pausa in secondi (0-3600)</RimCord_PauseDisplayDelaySeconds>
-    <RimCord_PauseDisplayDelaySecondsDesc>Quanto tempo attende RimCord prima di mostrare lo stato in pausa. Usa 0 per mostrarlo subito.</RimCord_PauseDisplayDelaySecondsDesc>
-    <RimCord_PauseDisplayDelayRangeWarning>Il ritardo della pausa deve essere un numero da 0 a 3600 secondi</RimCord_PauseDisplayDelayRangeWarning>
-    <RimCord_ShowMainMenuModCount>Mostra numero mod nel menu principale</RimCord_ShowMainMenuModCount>
-    <RimCord_ShowMainMenuModCountDesc>Visualizza il numero di mod non ufficiali attive nel menu principale</RimCord_ShowMainMenuModCountDesc>
-
-    <RimCord_ShowBiome>Mostra bioma</RimCord_ShowBiome>
-    <RimCord_ShowBiomeDesc>Visualizza il bioma corrente nello stato Discord</RimCord_ShowBiomeDesc>
-
-    <RimCord_ShowStorytellerIcon>Mostra icona del narratore</RimCord_ShowStorytellerIcon>
-    <RimCord_ShowStorytellerIconDesc>Usa la piccola immagine di Discord per il narratore attuale (Cassandra, Phoebe, Randy o modded)</RimCord_ShowStorytellerIconDesc>
-    <RimCord_ShowLetterEvents>Mostra eventi delle lettere</RimCord_ShowLetterEvents>
-    <RimCord_ShowLetterEventsDesc>Mostra gli eventi delle lettere e il testo dell'ultimo evento nello stato Discord</RimCord_ShowLetterEventsDesc>
-    <RimCord_ShowThreatAlerts>Mostra allerte di minaccia</RimCord_ShowThreatAlerts>
-    <RimCord_ShowThreatAlertsDesc>Mostra gli avvisi di incursioni e crisi mentali nello stato Discord</RimCord_ShowThreatAlertsDesc>
-    <RimCord_ShowGameConditions>Mostra condizioni di gioco</RimCord_ShowGameConditions>
-    <RimCord_ShowGameConditionsDesc>Mostra le condizioni di gioco attive come Fallout tossico o Tempesta solare nello stato Discord</RimCord_ShowGameConditionsDesc>
-
-
-    <RimCord_EnableCustomButton>Abilita pulsante Discord personalizzato</RimCord_EnableCustomButton>
-    <RimCord_EnableCustomButtonDesc>Aggiunge un pulsante cliccabile alla tua Rich Presence (Twitch, Patreon, ecc.)</RimCord_EnableCustomButtonDesc>
-    <RimCord_ButtonNote>Nota: I pulsanti sono visibili solo agli altri che visualizzano il tuo profilo, non a te stesso.</RimCord_ButtonNote>
-    <RimCord_DefaultButtonLabel>Guarda in diretta</RimCord_DefaultButtonLabel>
-    <RimCord_CustomButtonLabel>Etichetta pulsante (max 32 caratteri)</RimCord_CustomButtonLabel>
-    <RimCord_CustomButtonUrl>URL pulsante (deve iniziare con https://)</RimCord_CustomButtonUrl>
-    <RimCord_UrlWarning>L'URL deve iniziare con https:// per essere valido per i pulsanti Discord</RimCord_UrlWarning>
-
-    <!-- Status Messages -->
-    <RimCord_Status_Playing>Sta giocando a RimWorld</RimCord_Status_Playing>
-    <RimCord_Status_PlayingRimWorld>Sta giocando a RimWorld</RimCord_Status_PlayingRimWorld>
-    <RimCord_Status_Paused>Gioco in pausa</RimCord_Status_Paused>
-
-    <!-- Activity Messages -->
-    <RimCord_Activity_Raid>SOTTO ATTACCO!</RimCord_Activity_Raid>
-    <RimCord_Activity_MentalBreak>Gestendo crisi mentali</RimCord_Activity_MentalBreak>
-
-    <!-- Game Info -->
-    <RimCord_Colonist>colono</RimCord_Colonist>
-    <RimCord_Colonists>coloni</RimCord_Colonists>
-    <RimCord_ColonyLost>Colony Lost</RimCord_ColonyLost>
-    <RimCord_Year>Anno</RimCord_Year>
-
-    <!-- Menu -->
-    <RimCord_MainMenu>Menu Principale</RimCord_MainMenu>
-    <RimCord_BrowsingMods>Sfogliando mod e impostazioni</RimCord_BrowsingMods>
-
-    <!-- Events -->
-    <RimCord_UnderAttack>SOTTO ATTACCO!</RimCord_UnderAttack>
-    <RimCord_RaidBy>Incursione di {0}</RimCord_RaidBy>
-    <RimCord_MentalBreak>Crisi Mentale</RimCord_MentalBreak>
-    <RimCord_Event>Evento</RimCord_Event>
-
-    <!-- Mod Count -->
-    <RimCord_Mod>mod</RimCord_Mod>
-    <RimCord_Mods>mods</RimCord_Mods>
-
-    <!-- Paused Context -->
-    <RimCord_Paused_Planning>Attualmente pianificando</RimCord_Paused_Planning>
-    <RimCord_Paused_Raid_Interior>Pausa: Sono atterrati dentro!</RimCord_Paused_Raid_Interior>
-    <RimCord_Paused_Raid_Assault>Pausa: Pianificando il contrattacco</RimCord_Paused_Raid_Assault>
-    <RimCord_Paused_Raid_Sappers>Pausa: Ignorano la killbox</RimCord_Paused_Raid_Sappers>
-    <RimCord_Paused_Raid_Siege>Pausa: Hanno portato i mortai</RimCord_Paused_Raid_Siege>
-    <RimCord_Paused_Raid_Mechanoid>Pausa: Minaccia meccanode</RimCord_Paused_Raid_Mechanoid>
-    <RimCord_Paused_Raid_Generic>Pausa: {0} sta attaccando</RimCord_Paused_Raid_Generic>
-    <RimCord_Paused_Raid_Default>Pausa: Sotto attacco</RimCord_Paused_Raid_Default>
-    <RimCord_Paused_MentalBreak>Pausa: {0} sta {1}</RimCord_Paused_MentalBreak>
-    <RimCord_Paused_SolarFlare>Pausa: Senza corrente (Eruzione Solare)</RimCord_Paused_SolarFlare>
-    <RimCord_Paused_ToxicFallout>Pausa: Lockdown (Pioggia Tossica)</RimCord_Paused_ToxicFallout>
-    <RimCord_Paused_Eclipse>Pausa: Al buio (Eclissi)</RimCord_Paused_Eclipse>
-    <RimCord_Paused_Aurora>Pausa: Ammirando l'Aurora</RimCord_Paused_Aurora>
-    <RimCord_Paused_HeatWave>Pausa: Raffreddamento (Ondata di Calore)</RimCord_Paused_HeatWave>
-    <RimCord_Paused_ColdSnap>Pausa: Riscaldamento (Ondata di Freddo)</RimCord_Paused_ColdSnap>
-    <RimCord_Paused_VolcanicWinter>Pausa: Inverno Vulcanico</RimCord_Paused_VolcanicWinter>
-    <RimCord_Paused_Flashstorm>Pausa: Tempesta di fulmini</RimCord_Paused_Flashstorm>
-    <RimCord_Paused_OrbitalTrader>Pausa: Contrattando con i mercanti orbitali</RimCord_Paused_OrbitalTrader>
-    <RimCord_Paused_CaravanTrader>Pausa: Analizzando le offerte</RimCord_Paused_CaravanTrader>
-    <RimCord_Paused_NightShift>Pausa: Turno di notte</RimCord_Paused_NightShift>
-    <RimCord_Paused_Rain>Pausa: Tempo tempestoso</RimCord_Paused_Rain>
-    <RimCord_Paused_Snow>Pausa: Deserto ghiacciato</RimCord_Paused_Snow>
-    <RimCord_Paused_Fog>Pausa: Scarsa visibilità</RimCord_Paused_Fog>
-    <RimCord_Paused_Peaceful>Pausa: Produzione pacifica</RimCord_Paused_Peaceful>
-    <RimCord_Paused_Condition_Generic>Pausa: {0}</RimCord_Paused_Condition_Generic>
+  <RimCord_Section_General>Generale</RimCord_Section_General>
+  <RimCord_Section_Appearance>Aspetto</RimCord_Section_Appearance>
+  <RimCord_Section_CustomPresence>Presenza personalizzata</RimCord_Section_CustomPresence>
+  <RimCord_Section_Activities>Attività</RimCord_Section_Activities>
+  <RimCord_Section_Events>Eventi</RimCord_Section_Events>
+  <RimCord_Section_Dlcs>DLC</RimCord_Section_Dlcs>
+  <RimCord_Section_Population>Popolazione</RimCord_Section_Population>
+  <RimCord_Section_Privacy>Privacy</RimCord_Section_Privacy>
+  <RimCord_Section_Advanced>Avanzate</RimCord_Section_Advanced>
+  <RimCord_Section_Diagnostics>Diagnostica</RimCord_Section_Diagnostics>
+  <RimCord_Enabled>Attiva Discord Rich Presence</RimCord_Enabled>
+  <RimCord_Enabled_Tip>Interruttore principale. Se spento, RimCord cancella il tuo stato Discord.</RimCord_Enabled_Tip>
+  <RimCord_Preset>Preimpostazione</RimCord_Preset>
+  <RimCord_Preset_Confirm>Applicare la preimpostazione {0}? I tuoi modelli attuali verranno sostituiti.</RimCord_Preset_Confirm>
+  <RimCord_Preset_Classic>Classica</RimCord_Preset_Classic>
+  <RimCord_Preset_Minimal>Minima</RimCord_Preset_Minimal>
+  <RimCord_Preset_Detailed>Dettagliata</RimCord_Preset_Detailed>
+  <RimCord_Preset_Immersive>Immersiva</RimCord_Preset_Immersive>
+  <RimCord_Preset_Story>Racconto</RimCord_Preset_Story>
+  <RimCord_Preset_Statistics>Statistiche</RimCord_Preset_Statistics>
+  <RimCord_Preset_Privacy>Riservata</RimCord_Preset_Privacy>
+  <RimCord_Preset_Custom>Personalizzata</RimCord_Preset_Custom>
+  <RimCord_Preset_Classic_Desc>La disposizione di RimCord 1.x: colonia, data, bioma e numero di coloni.</RimCord_Preset_Classic_Desc>
+  <RimCord_Preset_Minimal_Desc>Solo l'attività attuale e la data.</RimCord_Preset_Minimal_Desc>
+  <RimCord_Preset_Detailed_Desc>Colonia, data, stagione, temperatura, ricchezza e narratore.</RimCord_Preset_Detailed_Desc>
+  <RimCord_Preset_Immersive_Desc>Cosa stanno facendo ora i tuoi coloni, raccontato come nel gioco.</RimCord_Preset_Immersive_Desc>
+  <RimCord_Preset_Story_Desc>Giorni sopravvissuti e ultimo evento, raccontati come una storia.</RimCord_Preset_Story_Desc>
+  <RimCord_Preset_Statistics_Desc>Numeri: coloni, prigionieri, animali, ricchezza e umore.</RimCord_Preset_Statistics_Desc>
+  <RimCord_Preset_Privacy_Desc>Niente nomi né numeri. Mostra solo che tipo di cosa sta succedendo.</RimCord_Preset_Privacy_Desc>
+  <RimCord_Preset_Custom_Desc>I tuoi modelli. Modificali in Presenza personalizzata.</RimCord_Preset_Custom_Desc>
+  <RimCord_PauseDetection>Mostra quando il gioco è in pausa</RimCord_PauseDetection>
+  <RimCord_PauseDetection_Tip>Dopo il ritardo vengono usati i modelli di pausa.</RimCord_PauseDetection_Tip>
+  <RimCord_PauseDelay>Ritardo pausa: {0} s</RimCord_PauseDelay>
+  <RimCord_Timestamps>Tempo trascorso</RimCord_Timestamps>
+  <RimCord_Timestamps_None>Nessuno</RimCord_Timestamps_None>
+  <RimCord_Timestamps_SinceLaunch>Dall'avvio del gioco</RimCord_Timestamps_SinceLaunch>
+  <RimCord_Timestamps_SinceColonyLoaded>Dal caricamento della colonia</RimCord_Timestamps_SinceColonyLoaded>
+  <RimCord_Timestamps_ActivePlay>Gioco attivo (pause escluse)</RimCord_Timestamps_ActivePlay>
+  <RimCord_Timestamps_SinceActivity>Dall'attività attuale</RimCord_Timestamps_SinceActivity>
+  <RimCord_Timestamps_SinceEvent>Dall'evento attuale</RimCord_Timestamps_SinceEvent>
+  <RimCord_Timestamps_None_Desc>Discord non mostra alcun timer.</RimCord_Timestamps_None_Desc>
+  <RimCord_Timestamps_SinceLaunch_Desc>Conta dall'avvio di RimWorld.</RimCord_Timestamps_SinceLaunch_Desc>
+  <RimCord_Timestamps_SinceColonyLoaded_Desc>Conta dal caricamento del salvataggio attuale. I menu contano dall'avvio.</RimCord_Timestamps_SinceColonyLoaded_Desc>
+  <RimCord_Timestamps_ActivePlay_Desc>Conta il tempo di gioco senza pausa nel salvataggio attuale. Nascosto durante la pausa.</RimCord_Timestamps_ActivePlay_Desc>
+  <RimCord_Timestamps_SinceActivity_Desc>Riparte quando cambia l'attività rilevata.</RimCord_Timestamps_SinceActivity_Desc>
+  <RimCord_Timestamps_SinceEvent_Desc>Riparte a ogni evento; altrimenti tempo della colonia.</RimCord_Timestamps_SinceEvent_Desc>
+  <RimCord_MigratedNote>Le tue impostazioni di RimCord 1.x sono state convertite nella preimpostazione Classica.</RimCord_MigratedNote>
+  <RimCord_LargeImage>Immagine grande</RimCord_LargeImage>
+  <RimCord_LargeImage_Auto>Automatica (evento, attività, bioma)</RimCord_LargeImage_Auto>
+  <RimCord_LargeImage_Default>Sempre il logo di RimWorld</RimCord_LargeImage_Default>
+  <RimCord_LargeImage_Custom>Personalizzata</RimCord_LargeImage_Custom>
+  <RimCord_SmallImage>Immagine piccola</RimCord_SmallImage>
+  <RimCord_SmallImage_Storyteller>Narratore</RimCord_SmallImage_Storyteller>
+  <RimCord_SmallImage_Activity>Attività attuale</RimCord_SmallImage_Activity>
+  <RimCord_SmallImage_None>Nessuna</RimCord_SmallImage_None>
+  <RimCord_SmallImage_Custom>Personalizzata</RimCord_SmallImage_Custom>
+  <RimCord_CustomImage>Chiave immagine o URL</RimCord_CustomImage>
+  <RimCord_InvalidImage>Usa una chiave asset dell'applicazione Discord di RimCord o un URL di immagine https://.</RimCord_InvalidImage>
+  <RimCord_ImageHelp>Le immagini personalizzate possono essere una chiave asset caricata nell'applicazione Discord di RimCord o un link https:// pubblico.</RimCord_ImageHelp>
+  <RimCord_ExtendedArtworkPending>Le immagini di eventi, biomi e stagioni non sono ancora caricate; quegli spazi usano le immagini predefinite.</RimCord_ExtendedArtworkPending>
+  <RimCord_Buttons>Pulsanti</RimCord_Buttons>
+  <RimCord_ButtonEnabled>Pulsante {0}</RimCord_ButtonEnabled>
+  <RimCord_ButtonLabel>Etichetta</RimCord_ButtonLabel>
+  <RimCord_ButtonUrl>URL</RimCord_ButtonUrl>
+  <RimCord_InvalidUrl>L'URL deve iniziare con https:// o http://.</RimCord_InvalidUrl>
+  <RimCord_ButtonsNote>Discord mostra i pulsanti solo agli altri, mai sul tuo profilo. Le etichette possono usare segnaposto.</RimCord_ButtonsNote>
+  <RimCord_DefaultButtonLabel>Guarda in diretta</RimCord_DefaultButtonLabel>
+  <RimCord_TemplateContext>Situazione</RimCord_TemplateContext>
+  <RimCord_TemplateContext_default>Predefinita (in gioco)</RimCord_TemplateContext_default>
+  <RimCord_TemplateContext_paused>In pausa</RimCord_TemplateContext_paused>
+  <RimCord_TemplateContext_menu>Menu principale</RimCord_TemplateContext_menu>
+  <RimCord_TemplateContext_Event>Evento: {0}</RimCord_TemplateContext_Event>
+  <RimCord_TemplateContext_DefaultNote>Usata in gioco quando non si applica nessun'altra situazione. Le altre situazioni ereditano da qui i campi vuoti.</RimCord_TemplateContext_DefaultNote>
+  <RimCord_TemplateContext_InheritNote>I campi vuoti vengono ereditati dalla situazione predefinita.</RimCord_TemplateContext_InheritNote>
+  <RimCord_Template_Details>Dettagli (riga superiore)</RimCord_Template_Details>
+  <RimCord_Template_State>Stato (seconda riga)</RimCord_Template_State>
+  <RimCord_Template_LargeText>Descrizione immagine grande</RimCord_Template_LargeText>
+  <RimCord_Template_SmallText>Descrizione immagine piccola</RimCord_Template_SmallText>
+  <RimCord_Template_Inherited>Ereditato: {0}</RimCord_Template_Inherited>
+  <RimCord_ResetContext>Ripristina questa situazione</RimCord_ResetContext>
+  <RimCord_TemplateSyntax>Sintassi: {colony} inserisce un valore. {colony|faction} usa il primo che ha un valore. [ testo {wealth} ] scompare se un segnaposto all'interno è vuoto. Scrivi {{ }} o [[ ]] per parentesi letterali.</RimCord_TemplateSyntax>
+  <RimCord_Placeholders>Segnaposto</RimCord_Placeholders>
+  <RimCord_Search>Cerca</RimCord_Search>
+  <RimCord_PlaceholderInsertHelp>Fai clic su un segnaposto per aggiungerlo all'ultimo campo modificato. Viene anche copiato negli appunti.</RimCord_PlaceholderInsertHelp>
+  <RimCord_PhGroup_colony>Colonia</RimCord_PhGroup_colony>
+  <RimCord_PhGroup_population>Popolazione</RimCord_PhGroup_population>
+  <RimCord_PhGroup_time>Tempo</RimCord_PhGroup_time>
+  <RimCord_PhGroup_world>Mondo</RimCord_PhGroup_world>
+  <RimCord_PhGroup_events>Eventi e minacce</RimCord_PhGroup_events>
+  <RimCord_PhGroup_menu>Menu</RimCord_PhGroup_menu>
+  <RimCord_PhGroup_dlc>DLC</RimCord_PhGroup_dlc>
+  <RimCord_Template_UnknownPlaceholder>Segnaposto sconosciuto: {0}</RimCord_Template_UnknownPlaceholder>
+  <RimCord_Template_InvalidName>Nome di segnaposto non valido: {0}</RimCord_Template_InvalidName>
+  <RimCord_Template_TooLong>Modello più lungo di {0} caratteri</RimCord_Template_TooLong>
+  <RimCord_Template_UnclosedBrace>Una { non è chiusa</RimCord_Template_UnclosedBrace>
+  <RimCord_Template_StrayBrace>Una } non ha la sua {</RimCord_Template_StrayBrace>
+  <RimCord_Template_UnclosedBracket>Una [ non è chiusa</RimCord_Template_UnclosedBracket>
+  <RimCord_Template_StrayBracket>Una ] non ha la sua [</RimCord_Template_StrayBracket>
+  <RimCord_Template_TooDeep>Troppi gruppi [ ] annidati</RimCord_Template_TooDeep>
+  <RimCord_Ph_colony>Nome della colonia (insediamento)</RimCord_Ph_colony>
+  <RimCord_Ph_faction>Nome della tua fazione</RimCord_Ph_faction>
+  <RimCord_Ph_settlements>Numero dei tuoi insediamenti</RimCord_Ph_settlements>
+  <RimCord_Ph_wealth>Ricchezza della colonia</RimCord_Ph_wealth>
+  <RimCord_Ph_mood>Umore medio dei coloni, in percentuale</RimCord_Ph_mood>
+  <RimCord_Ph_mood_label>Umore medio con etichetta</RimCord_Ph_mood_label>
+  <RimCord_Ph_research>Progetto di ricerca attuale</RimCord_Ph_research>
+  <RimCord_Ph_research_progress>Avanzamento della ricerca</RimCord_Ph_research_progress>
+  <RimCord_Ph_activity>Attività rilevata della colonia</RimCord_Ph_activity>
+  <RimCord_Ph_colonists>Coloni nell'ambito scelto</RimCord_Ph_colonists>
+  <RimCord_Ph_total_colonists>Tutti i coloni liberi della tua fazione</RimCord_Ph_total_colonists>
+  <RimCord_Ph_caravan_colonists>Coloni in viaggio nelle carovane</RimCord_Ph_caravan_colonists>
+  <RimCord_Ph_prisoners>Prigionieri</RimCord_Ph_prisoners>
+  <RimCord_Ph_slaves>Schiavi</RimCord_Ph_slaves>
+  <RimCord_Ph_children>Bambini</RimCord_Ph_children>
+  <RimCord_Ph_animals>Animali della colonia</RimCord_Ph_animals>
+  <RimCord_Ph_mechanoids>Meccanoidi della colonia</RimCord_Ph_mechanoids>
+  <RimCord_Ph_population>Testo della popolazione secondo l'impostazione di visualizzazione</RimCord_Ph_population>
+  <RimCord_Ph_colonists_label>Numero di coloni con etichetta</RimCord_Ph_colonists_label>
+  <RimCord_Ph_year>Anno di gioco</RimCord_Ph_year>
+  <RimCord_Ph_year_label>Anno con etichetta</RimCord_Ph_year_label>
+  <RimCord_Ph_quadrum>Quadrum</RimCord_Ph_quadrum>
+  <RimCord_Ph_season>Stagione</RimCord_Ph_season>
+  <RimCord_Ph_day>Giorno del quadrum</RimCord_Ph_day>
+  <RimCord_Ph_days_survived>Giorni dalla fondazione della colonia</RimCord_Ph_days_survived>
+  <RimCord_Ph_days_survived_label>Giorni sopravvissuti con etichetta</RimCord_Ph_days_survived_label>
+  <RimCord_Ph_date>Quadrum e anno</RimCord_Ph_date>
+  <RimCord_Ph_biome>Bioma</RimCord_Ph_biome>
+  <RimCord_Ph_temperature>Temperatura esterna</RimCord_Ph_temperature>
+  <RimCord_Ph_weather>Meteo</RimCord_Ph_weather>
+  <RimCord_Ph_storyteller>Narratore</RimCord_Ph_storyteller>
+  <RimCord_Ph_difficulty>Difficoltà</RimCord_Ph_difficulty>
+  <RimCord_Ph_status>In gioco, in pausa o menu principale</RimCord_Ph_status>
+  <RimCord_Ph_game_version>Versione di RimWorld</RimCord_Ph_game_version>
+  <RimCord_Ph_event>Evento attuale</RimCord_Ph_event>
+  <RimCord_Ph_event_detail>Dettaglio aggiuntivo dell'evento</RimCord_Ph_event_detail>
+  <RimCord_Ph_event_count>Quante volte si è ripetuto l'evento, come ×3</RimCord_Ph_event_count>
+  <RimCord_Ph_hostiles>Numero di nemici attivi</RimCord_Ph_hostiles>
+  <RimCord_Ph_hostiles_label>Numero di nemici con etichetta</RimCord_Ph_hostiles_label>
+  <RimCord_Ph_hostile_faction>Fazione attaccante</RimCord_Ph_hostile_faction>
+  <RimCord_Ph_wounded>Coloni a terra o sanguinanti</RimCord_Ph_wounded>
+  <RimCord_Ph_wounded_label>Feriti con etichetta</RimCord_Ph_wounded_label>
+  <RimCord_Ph_paused_context>Testo d'atmosfera mostrato in pausa</RimCord_Ph_paused_context>
+  <RimCord_Ph_caravan_members>Coloni nella carovana in viaggio</RimCord_Ph_caravan_members>
+  <RimCord_Ph_caravan_members_label>Coloni della carovana con etichetta</RimCord_Ph_caravan_members_label>
+  <RimCord_Ph_caravan_eta>Arrivo stimato della carovana</RimCord_Ph_caravan_eta>
+  <RimCord_Ph_ui_context>Schermata attuale (menu principale, creazione del mondo, ...)</RimCord_Ph_ui_context>
+  <RimCord_Ph_menu_activity>Cosa stai facendo nel menu principale</RimCord_Ph_menu_activity>
+  <RimCord_Ph_mods>Numero di mod attive</RimCord_Ph_mods>
+  <RimCord_Ph_mods_label>Numero di mod con etichetta</RimCord_Ph_mods_label>
+  <RimCord_Ph_dlcs>DLC attivi</RimCord_Ph_dlcs>
+  <RimCord_Ph_dlc_count>Numero di DLC attivi</RimCord_Ph_dlc_count>
+  <RimCord_Ph_royal_title>Titolo reale più alto della colonia</RimCord_Ph_royal_title>
+  <RimCord_Ph_ideoligion>La tua ideoligione principale</RimCord_Ph_ideoligion>
+  <RimCord_Ph_xenotype>Xenotipo più comune tra i coloni</RimCord_Ph_xenotype>
+  <RimCord_Ph_monolith_level>Livello del monolito del vuoto</RimCord_Ph_monolith_level>
+  <RimCord_Ph_entities_contained>Entità su piattaforme di contenimento</RimCord_Ph_entities_contained>
+  <RimCord_Ph_gravship>Nome della gravinave sulla mappa attuale</RimCord_Ph_gravship>
+  <RimCord_Ph_planet_layer>Strato spaziale (orbita) fuori dalla superficie</RimCord_Ph_planet_layer>
+  <RimCord_ActivitiesEnabled>Rileva cosa sta facendo la colonia</RimCord_ActivitiesEnabled>
+  <RimCord_ActivitiesEnabled_Tip>Le attività riempiono il segnaposto {activity} e l'immagine dell'attività.</RimCord_ActivitiesEnabled_Tip>
+  <RimCord_HeuristicActivities>Includi attività stimate</RimCord_HeuristicActivities>
+  <RimCord_HeuristicActivities_Tip>Le attività lavorative sono stimate da ciò che fa la maggior parte dei coloni svegli. Nella diagnostica sono segnate come stime.</RimCord_HeuristicActivities_Tip>
+  <RimCord_ActivityMinSeconds>Durata minima per attività: {0} s</RimCord_ActivityMinSeconds>
+  <RimCord_ActivityCategory_Colony>Vita della colonia (commercio, visitatori, cure)</RimCord_ActivityCategory_Colony>
+  <RimCord_ActivityCategory_Work>Lavoro (costruzione, ricerca, coltivazione, ...)</RimCord_ActivityCategory_Work>
+  <RimCord_ActivityCategory_Military>Combattimento</RimCord_ActivityCategory_Military>
+  <RimCord_ActivityCategory_Travel>Viaggi (mappa del mondo, carovane, lancio)</RimCord_ActivityCategory_Travel>
+  <RimCord_ActivityCategory_Interface>Interfaccia</RimCord_ActivityCategory_Interface>
+  <RimCord_ActivityCategory_Dlc>Attività dei DLC</RimCord_ActivityCategory_Dlc>
+  <RimCord_CurrentActivity>Attività attuale: {0} ({1})</RimCord_CurrentActivity>
+  <RimCord_Heuristic>stimata</RimCord_Heuristic>
+  <RimCord_Confirmed>confermata</RimCord_Confirmed>
+  <RimCord_Activity_NewSettlement>Fonda un nuovo insediamento</RimCord_Activity_NewSettlement>
+  <RimCord_Activity_ExpandingColony>Espande la colonia</RimCord_Activity_ExpandingColony>
+  <RimCord_Activity_ManagingColony>Gestisce la colonia</RimCord_Activity_ManagingColony>
+  <RimCord_Activity_Recovering>Cura i feriti</RimCord_Activity_Recovering>
+  <RimCord_Activity_Construction>Costruisce</RimCord_Activity_Construction>
+  <RimCord_Activity_Research>Fa ricerca</RimCord_Activity_Research>
+  <RimCord_Activity_Research_Project>Ricerca: {0}</RimCord_Activity_Research_Project>
+  <RimCord_Activity_Farming>Coltiva</RimCord_Activity_Farming>
+  <RimCord_Activity_Crafting>Fabbrica oggetti</RimCord_Activity_Crafting>
+  <RimCord_Activity_Mining>Scava in miniera</RimCord_Activity_Mining>
+  <RimCord_Activity_Hunting>Caccia</RimCord_Activity_Hunting>
+  <RimCord_Activity_Surgery>Esegue un intervento chirurgico</RimCord_Activity_Surgery>
+  <RimCord_Activity_ManagingPrisoners>Gestisce i prigionieri</RimCord_Activity_ManagingPrisoners>
+  <RimCord_Activity_HandlingAnimals>Doma e addestra animali</RimCord_Activity_HandlingAnimals>
+  <RimCord_Activity_Trading>Commercia</RimCord_Activity_Trading>
+  <RimCord_Activity_HostingVisitors>Ospita visitatori</RimCord_Activity_HostingVisitors>
+  <RimCord_Activity_Defending>Difende la colonia</RimCord_Activity_Defending>
+  <RimCord_Activity_Defending_Faction>Si difende da {0}</RimCord_Activity_Defending_Faction>
+  <RimCord_Activity_AttackingSettlement>Attacca un insediamento</RimCord_Activity_AttackingSettlement>
+  <RimCord_Activity_AttackingSettlement_Named>Attacca {0}</RimCord_Activity_AttackingSettlement_Named>
+  <RimCord_Activity_WorldMap>Guarda la mappa del mondo</RimCord_Activity_WorldMap>
+  <RimCord_Activity_Caravan>Viaggia in carovana</RimCord_Activity_Caravan>
+  <RimCord_Activity_LeavingPlanet>Lancia la nave</RimCord_Activity_LeavingPlanet>
+  <RimCord_Activity_Psycasting>Usa poteri psichici</RimCord_Activity_Psycasting>
+  <RimCord_Activity_Ritual>Celebra un rituale</RimCord_Activity_Ritual>
+  <RimCord_Activity_Ritual_Named>Celebra un rituale: {0}</RimCord_Activity_Ritual_Named>
+  <RimCord_Activity_Conversion>Converte altri all'ideoligione</RimCord_Activity_Conversion>
+  <RimCord_Activity_GeneWork>Lavora con i geni</RimCord_Activity_GeneWork>
+  <RimCord_Activity_GeneExtraction>Estrae geni</RimCord_Activity_GeneExtraction>
+  <RimCord_Activity_GeneAssembly>Assembla xenogeni</RimCord_Activity_GeneAssembly>
+  <RimCord_Activity_GeneImplant>Impianta xenogermi</RimCord_Activity_GeneImplant>
+  <RimCord_Activity_Mechanitor>Gesta meccanoidi</RimCord_Activity_Mechanitor>
+  <RimCord_Activity_AnomalyResearch>Studia anomalie</RimCord_Activity_AnomalyResearch>
+  <RimCord_Activity_Gravship>Pilota la gravinave</RimCord_Activity_Gravship>
+  <RimCord_Activity_GravshipConstruction>Costruisce la gravinave</RimCord_Activity_GravshipConstruction>
+  <RimCord_Activity_Orbit>In orbita</RimCord_Activity_Orbit>
+  <RimCord_Activity_Shuttle>Viaggia in navetta</RimCord_Activity_Shuttle>
+  <RimCord_EventsEnabled>Mostra eventi e avvisi</RimCord_EventsEnabled>
+  <RimCord_EventsEnabled_Tip>Lettere, minacce ed emergenze vengono mostrate in ordine di priorità.</RimCord_EventsEnabled_Tip>
+  <RimCord_EventMinSeconds>Tempo minimo sullo schermo: {0} s</RimCord_EventMinSeconds>
+  <RimCord_EventMaxAge>Scarta eventi più vecchi di: {0} s</RimCord_EventMaxAge>
+  <RimCord_Priority>Priorità: {0}</RimCord_Priority>
+  <RimCord_ResetPriorities>Ripristina priorità</RimCord_ResetPriorities>
+  <RimCord_EventCategory_colony_destroyed>Colonia distrutta</RimCord_EventCategory_colony_destroyed>
+  <RimCord_EventCategory_raid>Incursioni e minacce</RimCord_EventCategory_raid>
+  <RimCord_EventCategory_emergency>Emergenze (incendi, fame, freddo, malattie, ...)</RimCord_EventCategory_emergency>
+  <RimCord_EventCategory_death>Morti</RimCord_EventCategory_death>
+  <RimCord_EventCategory_mentalbreak>Crolli mentali</RimCord_EventCategory_mentalbreak>
+  <RimCord_EventCategory_arrival>Arrivi (nuovi membri, nascite, buone notizie)</RimCord_EventCategory_arrival>
+  <RimCord_EventCategory_quest>Missioni</RimCord_EventCategory_quest>
+  <RimCord_EventCategory_condition>Condizioni (brillamento solare, ricaduta tossica, ...)</RimCord_EventCategory_condition>
+  <RimCord_EventCategory_letter>Altre lettere</RimCord_EventCategory_letter>
+  <RimCord_EventGeneric_colony_destroyed>La colonia è caduta</RimCord_EventGeneric_colony_destroyed>
+  <RimCord_EventGeneric_raid>Sotto attacco</RimCord_EventGeneric_raid>
+  <RimCord_EventGeneric_emergency>Affronta un'emergenza</RimCord_EventGeneric_emergency>
+  <RimCord_EventGeneric_death>Piange una perdita</RimCord_EventGeneric_death>
+  <RimCord_EventGeneric_mentalbreak>Un colono ha avuto un crollo mentale</RimCord_EventGeneric_mentalbreak>
+  <RimCord_EventGeneric_arrival>Buone notizie</RimCord_EventGeneric_arrival>
+  <RimCord_EventGeneric_quest>Una nuova missione</RimCord_EventGeneric_quest>
+  <RimCord_EventGeneric_condition>Condizioni strane</RimCord_EventGeneric_condition>
+  <RimCord_EventGeneric_letter>È successo qualcosa</RimCord_EventGeneric_letter>
+  <RimCord_Event_MentalBreak>{0}: {1}</RimCord_Event_MentalBreak>
+  <RimCord_Event_ColonyDestroyed>La colonia è caduta</RimCord_Event_ColonyDestroyed>
+  <RimCord_Emergency_Manhunter>Animali cacciatori di uomini</RimCord_Emergency_Manhunter>
+  <RimCord_Emergency_Infestation>Infestazione</RimCord_Emergency_Infestation>
+  <RimCord_Emergency_Breach>Falla nel contenimento</RimCord_Emergency_Breach>
+  <RimCord_Emergency_Fire>Incendio nella colonia</RimCord_Emergency_Fire>
+  <RimCord_Emergency_Starvation>I coloni muoiono di fame</RimCord_Emergency_Starvation>
+  <RimCord_Emergency_FoodShortage>Il cibo sta finendo</RimCord_Emergency_FoodShortage>
+  <RimCord_Emergency_Cold>Freddo glaciale</RimCord_Emergency_Cold>
+  <RimCord_Emergency_Heat>Caldo estremo</RimCord_Emergency_Heat>
+  <RimCord_Emergency_Disease>Epidemia</RimCord_Emergency_Disease>
+  <RimCord_Emergency_Injuries_One>{0} colono gravemente ferito</RimCord_Emergency_Injuries_One>
+  <RimCord_Emergency_Injuries_Many>{0} coloni gravemente feriti</RimCord_Emergency_Injuries_Many>
+  <RimCord_Emergency_PrisonBreak>Evasione dalla prigione</RimCord_Emergency_PrisonBreak>
+  <RimCord_Emergency_Power>Carenza di energia</RimCord_Emergency_Power>
+  <RimCord_Dlc_Royalty>Royalty</RimCord_Dlc_Royalty>
+  <RimCord_Dlc_Ideology>Ideology</RimCord_Dlc_Ideology>
+  <RimCord_Dlc_Biotech>Biotech</RimCord_Dlc_Biotech>
+  <RimCord_Dlc_Anomaly>Anomaly</RimCord_Dlc_Anomaly>
+  <RimCord_Dlc_Odyssey>Odyssey</RimCord_Dlc_Odyssey>
+  <RimCord_Dlc_Royalty_Tip>Titoli reali, poteri psichici, navette e cerimonie.</RimCord_Dlc_Royalty_Tip>
+  <RimCord_Dlc_Ideology_Tip>Nome dell'ideoligione, rituali e conversioni.</RimCord_Dlc_Ideology_Tip>
+  <RimCord_Dlc_Biotech_Tip>Xenotipi, lavoro genetico e gestazione di meccanoidi.</RimCord_Dlc_Biotech_Tip>
+  <RimCord_Dlc_Anomaly_Tip>Livello del monolito, entità contenute, studi e falle di contenimento.</RimCord_Dlc_Anomaly_Tip>
+  <RimCord_Dlc_Odyssey_Tip>Nome della gravinave, voli e orbita.</RimCord_Dlc_Odyssey_Tip>
+  <RimCord_Dlc_NotActive>Non attivo in questa partita</RimCord_Dlc_NotActive>
+  <RimCord_Dlc_Disabled>Disattivato</RimCord_Dlc_Disabled>
+  <RimCord_Dlc_Failed>Fermato dopo errori ripetuti (vedi il registro)</RimCord_Dlc_Failed>
+  <RimCord_Dlc_Running>In funzione</RimCord_Dlc_Running>
+  <RimCord_PopulationScope>Conta i coloni in</RimCord_PopulationScope>
+  <RimCord_PopulationScope_CurrentMap>La mappa che stai guardando</RimCord_PopulationScope_CurrentMap>
+  <RimCord_PopulationScope_CurrentSettlement>L'insediamento attuale</RimCord_PopulationScope_CurrentSettlement>
+  <RimCord_PopulationScope_Faction>Tutta la tua fazione (tutte le mappe e carovane)</RimCord_PopulationScope_Faction>
+  <RimCord_PopulationScope_CurrentMap_Tip>Solo i personaggi della mappa mostrata.</RimCord_PopulationScope_CurrentMap_Tip>
+  <RimCord_PopulationScope_CurrentSettlement_Tip>La tua mappa principale, anche mentre guardi un'altra mappa o il mondo.</RimCord_PopulationScope_CurrentSettlement_Tip>
+  <RimCord_PopulationScope_Faction_Tip>Ogni mappa, carovana e capsula di trasporto. Ogni personaggio è contato una volta.</RimCord_PopulationScope_Faction_Tip>
+  <RimCord_PopulationDisplay>Mostra il numero come</RimCord_PopulationDisplay>
+  <RimCord_PopulationDisplay_Party>Dimensione gruppo Discord (2 di 7)</RimCord_PopulationDisplay_Party>
+  <RimCord_PopulationDisplay_Text>Testo</RimCord_PopulationDisplay_Text>
+  <RimCord_PopulationDisplay_Both>Entrambi</RimCord_PopulationDisplay_Both>
+  <RimCord_PopulationDisplay_Hidden>Nascosto</RimCord_PopulationDisplay_Hidden>
+  <RimCord_PopulationDisplay_Party_Tip>Discord mostra il numero accanto alla riga di stato.</RimCord_PopulationDisplay_Party_Tip>
+  <RimCord_PopulationDisplay_Text_Tip>Il segnaposto {population} mostra "7 coloni".</RimCord_PopulationDisplay_Text_Tip>
+  <RimCord_PopulationDisplay_Both_Tip>Dimensione gruppo e testo.</RimCord_PopulationDisplay_Both_Tip>
+  <RimCord_PopulationDisplay_Hidden_Tip>Nessun numero di coloni.</RimCord_PopulationDisplay_Hidden_Tip>
+  <RimCord_PopulationNote>Prigionieri, schiavi, bambini, animali e meccanoidi hanno i propri segnaposto.</RimCord_PopulationNote>
+  <RimCord_Colonists>Coloni</RimCord_Colonists>
+  <RimCord_ColonyLost>Colonia perduta</RimCord_ColonyLost>
+  <RimCord_Count_Colonists_One>{0} colono</RimCord_Count_Colonists_One>
+  <RimCord_Count_Colonists_Many>{0} coloni</RimCord_Count_Colonists_Many>
+  <RimCord_Count_Days_One>{0} giorno sopravvissuto</RimCord_Count_Days_One>
+  <RimCord_Count_Days_Many>{0} giorni sopravvissuti</RimCord_Count_Days_Many>
+  <RimCord_Count_DaysRemaining_One>manca {0} giorno</RimCord_Count_DaysRemaining_One>
+  <RimCord_Count_DaysRemaining_Many>mancano {0} giorni</RimCord_Count_DaysRemaining_Many>
+  <RimCord_Count_HoursRemaining_One>manca {0} ora</RimCord_Count_HoursRemaining_One>
+  <RimCord_Count_HoursRemaining_Many>mancano {0} ore</RimCord_Count_HoursRemaining_Many>
+  <RimCord_Count_Hostiles_One>{0} nemico</RimCord_Count_Hostiles_One>
+  <RimCord_Count_Hostiles_Many>{0} nemici</RimCord_Count_Hostiles_Many>
+  <RimCord_Count_Mods_One>{0} mod</RimCord_Count_Mods_One>
+  <RimCord_Count_Mods_Many>{0} mod</RimCord_Count_Mods_Many>
+  <RimCord_Label_Year>Anno {0}</RimCord_Label_Year>
+  <RimCord_Label_Date>{1}, {0}</RimCord_Label_Date>
+  <RimCord_Label_Mood>Umore {0}%</RimCord_Label_Mood>
+  <RimCord_Label_Wounded>{0} feriti</RimCord_Label_Wounded>
+  <RimCord_PrivacyMode_Normal>Normale</RimCord_PrivacyMode_Normal>
+  <RimCord_PrivacyMode_Quick>Privacy rapida</RimCord_PrivacyMode_Quick>
+  <RimCord_PrivacyMode_Generic>Solo generico</RimCord_PrivacyMode_Generic>
+  <RimCord_PrivacyMode_Disabled>Rich Presence spenta</RimCord_PrivacyMode_Disabled>
+  <RimCord_PrivacyMode_Normal_Tip>Mostra ciò che permettono le opzioni sotto.</RimCord_PrivacyMode_Normal_Tip>
+  <RimCord_PrivacyMode_Quick_Tip>Nasconde anche nomi, ricchezza, numero di mod e pulsanti.</RimCord_PrivacyMode_Quick_Tip>
+  <RimCord_PrivacyMode_Generic_Tip>Solo "Sta giocando a RimWorld".</RimCord_PrivacyMode_Generic_Tip>
+  <RimCord_PrivacyMode_Disabled_Tip>Cancella il tuo stato Discord.</RimCord_PrivacyMode_Disabled_Tip>
+  <RimCord_AnonymizeNames>Sostituisci i nomi invece di nasconderli</RimCord_AnonymizeNames>
+  <RimCord_AnonymizeNames_Tip>Mostra "un colono" o "la colonia" al posto dei nomi reali.</RimCord_AnonymizeNames_Tip>
+  <RimCord_PrivacyShow>Consenti nella Rich Presence:</RimCord_PrivacyShow>
+  <RimCord_Privacy_HiddenByQuick>(nascosto dalla privacy rapida)</RimCord_Privacy_HiddenByQuick>
+  <RimCord_Privacy_ColonyName>Nome della colonia</RimCord_Privacy_ColonyName>
+  <RimCord_Privacy_FactionName>Nomi di fazione e ideoligione</RimCord_Privacy_FactionName>
+  <RimCord_Privacy_PawnNames>Nomi dei coloni</RimCord_Privacy_PawnNames>
+  <RimCord_Privacy_Population>Numeri della popolazione</RimCord_Privacy_Population>
+  <RimCord_Privacy_Wealth>Ricchezza</RimCord_Privacy_Wealth>
+  <RimCord_Privacy_Biome>Bioma</RimCord_Privacy_Biome>
+  <RimCord_Privacy_Temperature>Temperatura e meteo</RimCord_Privacy_Temperature>
+  <RimCord_Privacy_Storyteller>Narratore</RimCord_Privacy_Storyteller>
+  <RimCord_Privacy_Difficulty>Difficoltà</RimCord_Privacy_Difficulty>
+  <RimCord_Privacy_ModCount>Numero di mod</RimCord_Privacy_ModCount>
+  <RimCord_Privacy_Dlc>Elenco DLC</RimCord_Privacy_Dlc>
+  <RimCord_Privacy_Activity>Attività</RimCord_Privacy_Activity>
+  <RimCord_Privacy_Events>Eventi</RimCord_Privacy_Events>
+  <RimCord_Privacy_SessionTime>Tempo trascorso</RimCord_Privacy_SessionTime>
+  <RimCord_Privacy_Buttons>Pulsanti</RimCord_Privacy_Buttons>
+  <RimCord_PrivacyNote>Queste regole valgono ovunque: testo, descrizioni, pulsanti, dimensione del gruppo e timer, inclusi i modelli personalizzati.</RimCord_PrivacyNote>
+  <RimCord_Anon_ColonyName>la colonia</RimCord_Anon_ColonyName>
+  <RimCord_Anon_FactionName>una fazione</RimCord_Anon_FactionName>
+  <RimCord_Anon_PawnNames>Un colono</RimCord_Anon_PawnNames>
+  <RimCord_UpdateSpacing>Tempo minimo tra aggiornamenti: {0} s</RimCord_UpdateSpacing>
+  <RimCord_UpdateSpacing_Tip>Discord accetta circa cinque aggiornamenti ogni 20 secondi. Valori più alti ne inviano meno.</RimCord_UpdateSpacing_Tip>
+  <RimCord_AllowUnofficialClients>Consenti client Discord non ufficiali</RimCord_AllowUnofficialClients>
+  <RimCord_AllowUnofficialClients_Tip>Su Windows, RimCord si collega solo ai canali di Discord, Discord Canary o Discord PTB. Attivalo per altri client come arRPC.</RimCord_AllowUnofficialClients_Tip>
+  <RimCord_VerboseLogging>Registro dettagliato</RimCord_VerboseLogging>
+  <RimCord_VerboseLogging_Tip>Scrive i dettagli della connessione nel registro di RimWorld.</RimCord_VerboseLogging_Tip>
+  <RimCord_ImportExport>Importa ed esporta</RimCord_ImportExport>
+  <RimCord_ExportClipboard>Copia impostazioni negli appunti</RimCord_ExportClipboard>
+  <RimCord_ImportClipboard>Incolla impostazioni dagli appunti</RimCord_ImportClipboard>
+  <RimCord_ExportFile>Salva impostazioni su file</RimCord_ExportFile>
+  <RimCord_ImportFile>Carica impostazioni da file</RimCord_ImportFile>
+  <RimCord_ImportFileNote>File: {0}</RimCord_ImportFileNote>
+  <RimCord_Exported>Impostazioni copiate negli appunti.</RimCord_Exported>
+  <RimCord_ExportedFile>Impostazioni salvate in {0}</RimCord_ExportedFile>
+  <RimCord_Imported>Impostazioni importate.</RimCord_Imported>
+  <RimCord_Import_Confirm>Sostituire tutte le impostazioni di RimCord con quelle importate?</RimCord_Import_Confirm>
+  <RimCord_Import_Empty>Non c'è nulla da importare.</RimCord_Import_Empty>
+  <RimCord_Import_InvalidJson>Queste non sono impostazioni valide di RimCord.</RimCord_Import_InvalidJson>
+  <RimCord_Import_WrongFormat>Questa non è un'esportazione delle impostazioni di RimCord 2.</RimCord_Import_WrongFormat>
+  <RimCord_Import_NewerVersion>Queste impostazioni provengono da una versione più recente di RimCord. Aggiorna RimCord per importarle.</RimCord_Import_NewerVersion>
+  <RimCord_Import_TooLarge>Il file delle impostazioni è troppo grande.</RimCord_Import_TooLarge>
+  <RimCord_FileError>Impossibile accedere al file: {0}</RimCord_FileError>
+  <RimCord_FileMissing>File non trovato: {0}</RimCord_FileMissing>
+  <RimCord_ResetAll>Ripristina tutte le impostazioni</RimCord_ResetAll>
+  <RimCord_ResetAll_Confirm>Riportare tutte le impostazioni di RimCord ai valori predefiniti? Non si può annullare.</RimCord_ResetAll_Confirm>
+  <RimCord_Preview_Title>Anteprima (non inviata a Discord)</RimCord_Preview_Title>
+  <RimCord_Preview_Live>Partita in corso</RimCord_Preview_Live>
+  <RimCord_Preview_Scenario_Raid>Incursione</RimCord_Preview_Scenario_Raid>
+  <RimCord_Preview_Scenario_Research>Ricerca</RimCord_Preview_Scenario_Research>
+  <RimCord_Preview_Scenario_Winter>Pieno inverno</RimCord_Preview_Scenario_Winter>
+  <RimCord_Preview_Scenario_Caravan>Carovana</RimCord_Preview_Scenario_Caravan>
+  <RimCord_Preview_Scenario_Paused>In pausa</RimCord_Preview_Scenario_Paused>
+  <RimCord_Preview_Scenario_MainMenu>Menu principale</RimCord_Preview_Scenario_MainMenu>
+  <RimCord_Preview_Scenario_Gravship>Gravinave</RimCord_Preview_Scenario_Gravship>
+  <RimCord_Preview_Cleared>La Rich Presence è spenta</RimCord_Preview_Cleared>
+  <RimCord_Preview_Party>({0} di {1})</RimCord_Preview_Party>
+  <RimCord_Preview_Elapsed>{0} trascorso</RimCord_Preview_Elapsed>
+  <RimCord_Preview_Context>Situazione: {0}</RimCord_Preview_Context>
+  <RimCord_Preview_Quadrum>Giugusto</RimCord_Preview_Quadrum>
+  <RimCord_Preview_Season>Estate</RimCord_Preview_Season>
+  <RimCord_Preview_Winter>Inverno</RimCord_Preview_Winter>
+  <RimCord_Preview_Biome>Foresta temperata</RimCord_Preview_Biome>
+  <RimCord_Preview_Weather>Sereno</RimCord_Preview_Weather>
+  <RimCord_Preview_Difficulty>Lotta per la sopravvivenza</RimCord_Preview_Difficulty>
+  <RimCord_Preview_Research>Microelettronica</RimCord_Preview_Research>
+  <RimCord_Preview_Faction>Predoni Zannarossa</RimCord_Preview_Faction>
+  <RimCord_Preview_Orbit>Orbita</RimCord_Preview_Orbit>
+  <RimCord_Status_Playing>Sta giocando a RimWorld</RimCord_Status_Playing>
+  <RimCord_Status_PlayingRimWorld>Sta giocando a RimWorld</RimCord_Status_PlayingRimWorld>
+  <RimCord_Status_Paused>Gioco in pausa</RimCord_Status_Paused>
+  <RimCord_MainMenu>Menu principale</RimCord_MainMenu>
+  <RimCord_BrowsingMods>Esplora mod e impostazioni</RimCord_BrowsingMods>
+  <RimCord_Ui_None>RimWorld</RimCord_Ui_None>
+  <RimCord_Ui_MainMenu>Menu principale</RimCord_Ui_MainMenu>
+  <RimCord_Ui_ModsConfig>Gestisce le mod</RimCord_Ui_ModsConfig>
+  <RimCord_Ui_Loading>Caricamento</RimCord_Ui_Loading>
+  <RimCord_Ui_CreatingWorld>Crea un mondo</RimCord_Ui_CreatingWorld>
+  <RimCord_Ui_SelectingSite>Sceglie il luogo di atterraggio</RimCord_Ui_SelectingSite>
+  <RimCord_Ui_CreatingColonists>Sceglie i coloni</RimCord_Ui_CreatingColonists>
+  <RimCord_Ui_StartingColony>Avvia una nuova colonia</RimCord_Ui_StartingColony>
+  <RimCord_Ui_InGame>In gioco</RimCord_Ui_InGame>
+  <RimCord_Ui_GameOver>Partita finita</RimCord_Ui_GameOver>
+  <RimCord_Paused_Planning>Sta pianificando</RimCord_Paused_Planning>
+  <RimCord_Paused_Raid_Assault>In pausa: Pianifica il contrattacco</RimCord_Paused_Raid_Assault>
+  <RimCord_Paused_Raid_Sappers>In pausa: Ignorano la killbox</RimCord_Paused_Raid_Sappers>
+  <RimCord_Paused_Raid_Siege>In pausa: Hanno portato i mortai</RimCord_Paused_Raid_Siege>
+  <RimCord_Paused_Raid_Mechanoid>In pausa: Minaccia meccanoide</RimCord_Paused_Raid_Mechanoid>
+  <RimCord_Paused_SolarFlare>In pausa: Senza corrente (Brillamento solare)</RimCord_Paused_SolarFlare>
+  <RimCord_Paused_ToxicFallout>In pausa: Isolamento (Ricaduta tossica)</RimCord_Paused_ToxicFallout>
+  <RimCord_Paused_Eclipse>In pausa: Al buio (Eclissi)</RimCord_Paused_Eclipse>
+  <RimCord_Paused_Aurora>In pausa: Ammira l'aurora</RimCord_Paused_Aurora>
+  <RimCord_Paused_HeatWave>In pausa: Si rinfresca (Ondata di calore)</RimCord_Paused_HeatWave>
+  <RimCord_Paused_ColdSnap>In pausa: Resta al caldo (Ondata di freddo)</RimCord_Paused_ColdSnap>
+  <RimCord_Paused_VolcanicWinter>In pausa: Inverno vulcanico</RimCord_Paused_VolcanicWinter>
+  <RimCord_Paused_Flashstorm>In pausa: Tempesta di fulmini in arrivo</RimCord_Paused_Flashstorm>
+  <RimCord_Paused_OrbitalTrader>In pausa: Contratta con i mercanti orbitali</RimCord_Paused_OrbitalTrader>
+  <RimCord_Paused_NightShift>In pausa: Il turno di notte</RimCord_Paused_NightShift>
+  <RimCord_Paused_Rain>In pausa: Tempo burrascoso</RimCord_Paused_Rain>
+  <RimCord_Paused_Snow>In pausa: Distesa ghiacciata</RimCord_Paused_Snow>
+  <RimCord_Paused_Condition_Generic>In pausa: {0}</RimCord_Paused_Condition_Generic>
+  <RimCord_Diag_NotRunning>RimCord non è in esecuzione. Controlla il registro per errori di avvio.</RimCord_Diag_NotRunning>
+  <RimCord_Diag_State>Connessione a Discord: {0}</RimCord_Diag_State>
+  <RimCord_Diag_Transport>Trasporto: {0} ({1})</RimCord_Diag_Transport>
+  <RimCord_Diag_LastAttempt>Ultimo tentativo di connessione: {0}</RimCord_Diag_LastAttempt>
+  <RimCord_Diag_LastConnected>Connesso: {0}</RimCord_Diag_LastConnected>
+  <RimCord_Diag_LastSend>Ultimo aggiornamento inviato: {0}</RimCord_Diag_LastSend>
+  <RimCord_Diag_LastAck>Ultimo aggiornamento confermato da Discord: {0}</RimCord_Diag_LastAck>
+  <RimCord_Diag_NextSend>Prossimo aggiornamento consentito: {0}</RimCord_Diag_NextSend>
+  <RimCord_Diag_NextReconnect>Prossima riconnessione: {0}</RimCord_Diag_NextReconnect>
+  <RimCord_Diag_Reconnects>Tentativi falliti di fila: {0}</RimCord_Diag_Reconnects>
+  <RimCord_Diag_LastError>Ultimo errore: {0}</RimCord_Diag_LastError>
+  <RimCord_Diag_Context>Schermata: {0}, situazione del modello: {1}</RimCord_Diag_Context>
+  <RimCord_Diag_Activity>Attività: {0} ({1})</RimCord_Diag_Activity>
+  <RimCord_Diag_Event>Evento: {0}, in attesa: {1}</RimCord_Diag_Event>
+  <RimCord_Diag_Versions>RimCord {0}, RimWorld {1}, {2}</RimCord_Diag_Versions>
+  <RimCord_Diag_OtherRpcMod>È attiva un'altra mod per Discord: {0}. Due mod possono sovrascriversi lo stato.</RimCord_Diag_OtherRpcMod>
+  <RimCord_Diag_Never>mai</RimCord_Diag_Never>
+  <RimCord_Diag_Now>ora</RimCord_Diag_Now>
+  <RimCord_Diag_SecondsAgo>{0} s fa</RimCord_Diag_SecondsAgo>
+  <RimCord_Diag_InSeconds>tra {0} s</RimCord_Diag_InSeconds>
+  <RimCord_Diag_Reconnect>Riconnetti</RimCord_Diag_Reconnect>
+  <RimCord_Diag_Refresh>Invia di nuovo</RimCord_Diag_Refresh>
+  <RimCord_Diag_ClearEvents>Svuota eventi</RimCord_Diag_ClearEvents>
+  <RimCord_Diag_Copy>Copia rapporto</RimCord_Diag_Copy>
+  <RimCord_Diag_Copied>Diagnostica copiata negli appunti.</RimCord_Diag_Copied>
+  <RimCord_Diag_Payload>Ultimi dati inviati</RimCord_Diag_Payload>
+  <RimCord_Diag_PayloadNote>Esattamente ciò che è stato inviato a Discord, dopo le regole di privacy.</RimCord_Diag_PayloadNote>
+  <RimCord_Diag_None>nessuno</RimCord_Diag_None>
+  <RimCord_Diag_Performance>Prestazioni</RimCord_Diag_Performance>
+  <RimCord_Diag_ResetPerf>Azzera misurazioni</RimCord_Diag_ResetPerf>
+  <RimCord_Diag_Events>Coda eventi</RimCord_Diag_Events>
+  <RimCord_Diag_Recent>Terminati di recente:</RimCord_Diag_Recent>
+  <RimCord_IpcState_Stopped>fermata</RimCord_IpcState_Stopped>
+  <RimCord_IpcState_Disconnected>non connesso</RimCord_IpcState_Disconnected>
+  <RimCord_IpcState_Connecting>connessione in corso</RimCord_IpcState_Connecting>
+  <RimCord_IpcState_Connected>connesso</RimCord_IpcState_Connected>
+  <!-- Integrations (public API) -->
+  <RimCord_Section_Integrations>Integrazioni</RimCord_Section_Integrations>
+  <RimCord_Int_Intro>Altre mod possono aggiungere eventi, attività e segnaposto al tuo stato tramite l'API di RimCord. Passano dalle tue impostazioni sulla privacy e dai limiti di invio di RimCord, come tutto il resto.</RimCord_Int_Intro>
+  <RimCord_Int_Master>Consenti ad altre mod di aggiungere al mio stato</RimCord_Int_Master>
+  <RimCord_Int_Master_Tip>Disattivato: tutte le integrazioni qui sotto vengono ignorate e ciò che hanno aggiunto scompare.</RimCord_Int_Master_Tip>
+  <RimCord_Int_None>Nessuna mod si è ancora registrata nell'API di RimCord.</RimCord_Int_None>
+  <RimCord_Int_Api>Versione API {0}</RimCord_Int_Api>
+  <RimCord_Int_Enabled>Attivata</RimCord_Int_Enabled>
+  <RimCord_Int_Enabled_Tip>Disattivato: eventi, attività e segnaposto di questa mod vengono rimossi subito.</RimCord_Int_Enabled_Tip>
+  <RimCord_Int_Events>Eventi</RimCord_Int_Events>
+  <RimCord_Int_Activities>Attività</RimCord_Int_Activities>
+  <RimCord_Int_Placeholders>Segnaposto</RimCord_Int_Placeholders>
+  <RimCord_Int_Artwork>Consenti URL di immagini esterne</RimCord_Int_Artwork>
+  <RimCord_Int_Artwork_Tip>Disattivato: si mostrano solo le immagini caricate da RimCord su Discord. Attivato: questa mod può anche indicare link a immagini https. RimCord non controlla che si carichino.</RimCord_Int_Artwork_Tip>
+  <RimCord_Int_Priority>Spostamento di priorità: {0}</RimCord_Int_Priority>
+  <RimCord_Int_Priority_Tip>Si somma alla priorità di eventi e attività di questa mod. Restano sempre sotto le incursioni e le emergenze urgenti.</RimCord_Int_Priority_Tip>
+  <RimCord_Int_Reset>Ripristina le impostazioni di questa mod</RimCord_Int_Reset>
+  <RimCord_Int_Resume>Riprendi</RimCord_Int_Resume>
+  <RimCord_Int_Status>Stato: {0}</RimCord_Int_Status>
+  <RimCord_Int_Status_Active>attiva</RimCord_Int_Status_Active>
+  <RimCord_Int_Status_Disabled>disattivata</RimCord_Int_Status_Disabled>
+  <RimCord_Int_Status_Suspended>sospesa dopo errori ripetuti</RimCord_Int_Status_Suspended>
+  <RimCord_Int_Status_Incompatible>richiede l'API {0}, RimCord ha la {1}</RimCord_Int_Status_Incompatible>
+  <RimCord_Int_Summary>{0} eventi attivi, {1} fornitori di attività, {2} segnaposto, {3} immagini</RimCord_Int_Summary>
+  <RimCord_Int_Package>Pacchetto {0}, versione {1}</RimCord_Int_Package>
+  <RimCord_Int_LastError>Ultimo errore: {0}</RimCord_Int_LastError>
+  <RimCord_PhGroup_external>Altre mod</RimCord_PhGroup_external>
 </LanguageData>

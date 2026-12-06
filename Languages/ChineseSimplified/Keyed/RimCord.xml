@@ -1,109 +1,474 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
-    <!-- Settings -->
-    <RimCord_Settings_Section_Status>状态显示</RimCord_Settings_Section_Status>
-    <RimCord_Settings_Section_MainMenu>主菜单</RimCord_Settings_Section_MainMenu>
-    <RimCord_Settings_Section_Events>事件与警报</RimCord_Settings_Section_Events>
-    <RimCord_Settings_Section_Button>自定义按钮</RimCord_Settings_Section_Button>
-    <RimCord_Settings_Header>RimCord 设置</RimCord_Settings_Header>
-    <RimCord_Settings_HeaderDesc>配置 RimWorld 的 Discord Rich Presence 集成</RimCord_Settings_HeaderDesc>
-
-    <RimCord_EnableRichPresence>启用 Rich Presence</RimCord_EnableRichPresence>
-    <RimCord_EnableRichPresenceDesc>Discord Rich Presence 集成的主开关</RimCord_EnableRichPresenceDesc>
-
-    <RimCord_ShowColonyName>显示殖民地名称</RimCord_ShowColonyName>
-    <RimCord_ShowColonyNameDesc>在 Discord 状态中显示您的殖民地名称</RimCord_ShowColonyNameDesc>
-
-    <RimCord_ShowColonistCount>显示殖民者数量</RimCord_ShowColonistCount>
-    <RimCord_ShowColonistCountDesc>显示当前殖民者数量</RimCord_ShowColonistCountDesc>
-    <RimCord_ShowInGameYear>显示游戏年份</RimCord_ShowInGameYear>
-    <RimCord_ShowInGameYearDesc>在 Discord 状态中显示当前游戏年份</RimCord_ShowInGameYearDesc>
-    <RimCord_ShowInGameQuadrum>显示象限/月</RimCord_ShowInGameQuadrum>
-    <RimCord_ShowInGameQuadrumDesc>在 Discord 状态中显示当前游戏象限或月份</RimCord_ShowInGameQuadrumDesc>
-
-
-    <RimCord_EnablePauseDetection>检测暂停状态</RimCord_EnablePauseDetection>
-    <RimCord_EnablePauseDetectionDesc>游戏暂停时在 Discord 中显示暂停状态</RimCord_EnablePauseDetectionDesc>
-    <RimCord_PauseDisplayDelaySeconds>暂停显示延迟秒数 (0-3600)</RimCord_PauseDisplayDelaySeconds>
-    <RimCord_PauseDisplayDelaySecondsDesc>RimCord 在显示暂停状态前等待的时间。使用 0 可立即显示。</RimCord_PauseDisplayDelaySecondsDesc>
-    <RimCord_PauseDisplayDelayRangeWarning>暂停延迟必须是 0 到 3600 秒之间的数字</RimCord_PauseDisplayDelayRangeWarning>
-    <RimCord_ShowMainMenuModCount>显示主菜单模组数量</RimCord_ShowMainMenuModCount>
-    <RimCord_ShowMainMenuModCountDesc>浏览主菜单时显示已启用的非官方模组数量</RimCord_ShowMainMenuModCountDesc>
-
-    <RimCord_ShowBiome>显示生物群系</RimCord_ShowBiome>
-    <RimCord_ShowBiomeDesc>在 Discord 状态中显示当前生物群系</RimCord_ShowBiomeDesc>
-
-    <RimCord_ShowStorytellerIcon>显示叙述者图标</RimCord_ShowStorytellerIcon>
-    <RimCord_ShowStorytellerIconDesc>将 Discord 的小图标用于当前叙述者（卡桑德拉、菲比、兰迪或模组）</RimCord_ShowStorytellerIconDesc>
-    <RimCord_ShowLetterEvents>显示信件事件</RimCord_ShowLetterEvents>
-    <RimCord_ShowLetterEventsDesc>在 Discord 状态中显示信件事件和最近事件回退文本</RimCord_ShowLetterEventsDesc>
-    <RimCord_ShowThreatAlerts>显示威胁警报</RimCord_ShowThreatAlerts>
-    <RimCord_ShowThreatAlertsDesc>在 Discord 状态中显示袭击和精神崩溃警报</RimCord_ShowThreatAlertsDesc>
-    <RimCord_ShowGameConditions>显示游戏状态</RimCord_ShowGameConditions>
-    <RimCord_ShowGameConditionsDesc>在 Discord 状态中显示活跃的游戏状态，例如有毒沉降或太阳耀斑</RimCord_ShowGameConditionsDesc>
-
-
-    <RimCord_EnableCustomButton>启用自定义Discord按钮</RimCord_EnableCustomButton>
-    <RimCord_EnableCustomButtonDesc>在Rich Presence中添加可点击的按钮（Twitch、Patreon等）</RimCord_EnableCustomButtonDesc>
-    <RimCord_ButtonNote>注意：按钮只对查看您个人资料的他人可见，您自己看不到。</RimCord_ButtonNote>
-    <RimCord_DefaultButtonLabel>观看直播</RimCord_DefaultButtonLabel>
-    <RimCord_CustomButtonLabel>按钮标签（最多32个字符）</RimCord_CustomButtonLabel>
-    <RimCord_CustomButtonUrl>按钮URL（必须以https://开头）</RimCord_CustomButtonUrl>
-    <RimCord_UrlWarning>URL必须以https://开头才能用于Discord按钮</RimCord_UrlWarning>
-
-    <!-- Status Messages -->
-    <RimCord_Status_Playing>正在游玩 RimWorld</RimCord_Status_Playing>
-    <RimCord_Status_PlayingRimWorld>正在游玩 RimWorld</RimCord_Status_PlayingRimWorld>
-    <RimCord_Status_Paused>游戏已暂停</RimCord_Status_Paused>
-
-    <!-- Activity Messages -->
-    <RimCord_Activity_Raid>正在遭受袭击！</RimCord_Activity_Raid>
-    <RimCord_Activity_MentalBreak>正在处理精神崩溃</RimCord_Activity_MentalBreak>
-
-    <!-- Game Info -->
-    <RimCord_Colonist>殖民者</RimCord_Colonist>
-    <RimCord_Colonists>殖民者</RimCord_Colonists>
-    <RimCord_ColonyLost>Colony Lost</RimCord_ColonyLost>
-    <RimCord_Year>年</RimCord_Year>
-
-    <!-- Menu -->
-    <RimCord_MainMenu>主菜单</RimCord_MainMenu>
-    <RimCord_BrowsingMods>浏览模组和设置</RimCord_BrowsingMods>
-
-    <!-- Events -->
-    <RimCord_UnderAttack>正在遭受袭击！</RimCord_UnderAttack>
-    <RimCord_RaidBy>{0}的袭击</RimCord_RaidBy>
-    <RimCord_MentalBreak>精神崩溃</RimCord_MentalBreak>
-    <RimCord_Event>事件</RimCord_Event>
-
-    <!-- Mod Count -->
-    <RimCord_Mod>个模组</RimCord_Mod>
-    <RimCord_Mods>个模组</RimCord_Mods>
-
-    <!-- Paused Context -->
-    <RimCord_Paused_Planning>正在规划</RimCord_Paused_Planning>
-    <RimCord_Paused_Raid_Interior>暂停: 他们降落在室内!</RimCord_Paused_Raid_Interior>
-    <RimCord_Paused_Raid_Assault>暂停: 规划反击</RimCord_Paused_Raid_Assault>
-    <RimCord_Paused_Raid_Sappers>暂停: 他们无视防御工事</RimCord_Paused_Raid_Sappers>
-    <RimCord_Paused_Raid_Siege>暂停: 他们带来了迫击炮</RimCord_Paused_Raid_Siege>
-    <RimCord_Paused_Raid_Mechanoid>暂停: 机械体威胁</RimCord_Paused_Raid_Mechanoid>
-    <RimCord_Paused_Raid_Generic>暂停: {0}正在进攻</RimCord_Paused_Raid_Generic>
-    <RimCord_Paused_Raid_Default>暂停: 遭受袭击</RimCord_Paused_Raid_Default>
-    <RimCord_Paused_MentalBreak>暂停: {0}正在{1}</RimCord_Paused_MentalBreak>
-    <RimCord_Paused_SolarFlare>暂停: 无电力 (太阳耀斑)</RimCord_Paused_SolarFlare>
-    <RimCord_Paused_ToxicFallout>暂停: 封锁 (毒尘)</RimCord_Paused_ToxicFallout>
-    <RimCord_Paused_Eclipse>暂停: 黑暗中 (日食)</RimCord_Paused_Eclipse>
-    <RimCord_Paused_Aurora>暂停: 欣赏极光</RimCord_Paused_Aurora>
-    <RimCord_Paused_HeatWave>暂停: 降温中 (热浪)</RimCord_Paused_HeatWave>
-    <RimCord_Paused_ColdSnap>暂停: 取暖中 (寒流)</RimCord_Paused_ColdSnap>
-    <RimCord_Paused_VolcanicWinter>暂停: 火山冬天</RimCord_Paused_VolcanicWinter>
-    <RimCord_Paused_Flashstorm>暂停: 闪电风暴来袭</RimCord_Paused_Flashstorm>
-    <RimCord_Paused_OrbitalTrader>暂停: 与轨道商人交易</RimCord_Paused_OrbitalTrader>
-    <RimCord_Paused_CaravanTrader>暂停: 分析交易</RimCord_Paused_CaravanTrader>
-    <RimCord_Paused_NightShift>暂停: 夜班</RimCord_Paused_NightShift>
-    <RimCord_Paused_Rain>暂停: 暴风雨天气</RimCord_Paused_Rain>
-    <RimCord_Paused_Snow>暂停: 冰封荒野</RimCord_Paused_Snow>
-    <RimCord_Paused_Fog>暂停: 能见度低</RimCord_Paused_Fog>
-    <RimCord_Paused_Peaceful>暂停: 和平生产</RimCord_Paused_Peaceful>
-    <RimCord_Paused_Condition_Generic>暂停: {0}</RimCord_Paused_Condition_Generic>
+  <RimCord_Section_General>常规</RimCord_Section_General>
+  <RimCord_Section_Appearance>外观</RimCord_Section_Appearance>
+  <RimCord_Section_CustomPresence>自定义状态</RimCord_Section_CustomPresence>
+  <RimCord_Section_Activities>活动</RimCord_Section_Activities>
+  <RimCord_Section_Events>事件</RimCord_Section_Events>
+  <RimCord_Section_Dlcs>DLC</RimCord_Section_Dlcs>
+  <RimCord_Section_Population>人口</RimCord_Section_Population>
+  <RimCord_Section_Privacy>隐私</RimCord_Section_Privacy>
+  <RimCord_Section_Advanced>高级</RimCord_Section_Advanced>
+  <RimCord_Section_Diagnostics>诊断</RimCord_Section_Diagnostics>
+  <RimCord_Enabled>启用 Discord Rich Presence</RimCord_Enabled>
+  <RimCord_Enabled_Tip>总开关。关闭后 RimCord 会清除你的 Discord 状态。</RimCord_Enabled_Tip>
+  <RimCord_Preset>预设</RimCord_Preset>
+  <RimCord_Preset_Confirm>应用预设 {0}？当前模板将被替换。</RimCord_Preset_Confirm>
+  <RimCord_Preset_Classic>经典</RimCord_Preset_Classic>
+  <RimCord_Preset_Minimal>极简</RimCord_Preset_Minimal>
+  <RimCord_Preset_Detailed>详细</RimCord_Preset_Detailed>
+  <RimCord_Preset_Immersive>沉浸</RimCord_Preset_Immersive>
+  <RimCord_Preset_Story>故事</RimCord_Preset_Story>
+  <RimCord_Preset_Statistics>统计</RimCord_Preset_Statistics>
+  <RimCord_Preset_Privacy>隐私</RimCord_Preset_Privacy>
+  <RimCord_Preset_Custom>自定义</RimCord_Preset_Custom>
+  <RimCord_Preset_Classic_Desc>RimCord 1.x 的布局：殖民地、日期、生态区和殖民者人数。</RimCord_Preset_Classic_Desc>
+  <RimCord_Preset_Minimal_Desc>只显示当前活动和日期。</RimCord_Preset_Minimal_Desc>
+  <RimCord_Preset_Detailed_Desc>殖民地、日期、季节、气温、财富和叙事者。</RimCord_Preset_Detailed_Desc>
+  <RimCord_Preset_Immersive_Desc>用游戏里的口吻讲述殖民者此刻在做什么。</RimCord_Preset_Immersive_Desc>
+  <RimCord_Preset_Story_Desc>像讲故事一样显示存活天数和最近的事件。</RimCord_Preset_Story_Desc>
+  <RimCord_Preset_Statistics_Desc>数字：殖民者、囚犯、动物、财富和心情。</RimCord_Preset_Statistics_Desc>
+  <RimCord_Preset_Privacy_Desc>不显示名字和数字，只显示正在发生哪类事情。</RimCord_Preset_Privacy_Desc>
+  <RimCord_Preset_Custom_Desc>你自己的模板。在“自定义状态”中编辑。</RimCord_Preset_Custom_Desc>
+  <RimCord_PauseDetection>游戏暂停时显示</RimCord_PauseDetection>
+  <RimCord_PauseDetection_Tip>延迟过后会使用暂停模板。</RimCord_PauseDetection_Tip>
+  <RimCord_PauseDelay>暂停延迟：{0} 秒</RimCord_PauseDelay>
+  <RimCord_Timestamps>已用时间</RimCord_Timestamps>
+  <RimCord_Timestamps_None>无</RimCord_Timestamps_None>
+  <RimCord_Timestamps_SinceLaunch>自游戏启动起</RimCord_Timestamps_SinceLaunch>
+  <RimCord_Timestamps_SinceColonyLoaded>自殖民地载入起</RimCord_Timestamps_SinceColonyLoaded>
+  <RimCord_Timestamps_ActivePlay>实际游玩（不含暂停）</RimCord_Timestamps_ActivePlay>
+  <RimCord_Timestamps_SinceActivity>自当前活动起</RimCord_Timestamps_SinceActivity>
+  <RimCord_Timestamps_SinceEvent>自当前事件起</RimCord_Timestamps_SinceEvent>
+  <RimCord_Timestamps_None_Desc>Discord 不显示计时器。</RimCord_Timestamps_None_Desc>
+  <RimCord_Timestamps_SinceLaunch_Desc>从 RimWorld 启动时开始计时。</RimCord_Timestamps_SinceLaunch_Desc>
+  <RimCord_Timestamps_SinceColonyLoaded_Desc>从载入当前存档时开始计时。菜单中从启动时计时。</RimCord_Timestamps_SinceColonyLoaded_Desc>
+  <RimCord_Timestamps_ActivePlay_Desc>统计当前存档中未暂停的游玩时间。暂停时隐藏。</RimCord_Timestamps_ActivePlay_Desc>
+  <RimCord_Timestamps_SinceActivity_Desc>检测到的活动变化时重新计时。</RimCord_Timestamps_SinceActivity_Desc>
+  <RimCord_Timestamps_SinceEvent_Desc>每个事件重新计时；没有事件时使用殖民地时间。</RimCord_Timestamps_SinceEvent_Desc>
+  <RimCord_MigratedNote>你的 RimCord 1.x 设置已转换为经典预设。</RimCord_MigratedNote>
+  <RimCord_LargeImage>大图</RimCord_LargeImage>
+  <RimCord_LargeImage_Auto>自动（事件、活动、生态区）</RimCord_LargeImage_Auto>
+  <RimCord_LargeImage_Default>始终使用 RimWorld 标志</RimCord_LargeImage_Default>
+  <RimCord_LargeImage_Custom>自定义</RimCord_LargeImage_Custom>
+  <RimCord_SmallImage>小图</RimCord_SmallImage>
+  <RimCord_SmallImage_Storyteller>叙事者</RimCord_SmallImage_Storyteller>
+  <RimCord_SmallImage_Activity>当前活动</RimCord_SmallImage_Activity>
+  <RimCord_SmallImage_None>无</RimCord_SmallImage_None>
+  <RimCord_SmallImage_Custom>自定义</RimCord_SmallImage_Custom>
+  <RimCord_CustomImage>图片键或网址</RimCord_CustomImage>
+  <RimCord_InvalidImage>请使用 RimCord Discord 应用中的资源键，或 https:// 图片网址。</RimCord_InvalidImage>
+  <RimCord_ImageHelp>自定义图片可以是上传到 RimCord Discord 应用的资源键，也可以是公开的 https:// 链接。</RimCord_ImageHelp>
+  <RimCord_ExtendedArtworkPending>事件、生态区和季节的图片尚未上传，这些位置会使用默认图片。</RimCord_ExtendedArtworkPending>
+  <RimCord_Buttons>按钮</RimCord_Buttons>
+  <RimCord_ButtonEnabled>按钮 {0}</RimCord_ButtonEnabled>
+  <RimCord_ButtonLabel>文字</RimCord_ButtonLabel>
+  <RimCord_ButtonUrl>网址</RimCord_ButtonUrl>
+  <RimCord_InvalidUrl>网址必须以 https:// 或 http:// 开头。</RimCord_InvalidUrl>
+  <RimCord_ButtonsNote>Discord 只向其他人显示按钮，不会显示在你自己的资料上。文字可使用占位符。</RimCord_ButtonsNote>
+  <RimCord_DefaultButtonLabel>观看直播</RimCord_DefaultButtonLabel>
+  <RimCord_TemplateContext>情境</RimCord_TemplateContext>
+  <RimCord_TemplateContext_default>默认（游戏中）</RimCord_TemplateContext_default>
+  <RimCord_TemplateContext_paused>暂停</RimCord_TemplateContext_paused>
+  <RimCord_TemplateContext_menu>主菜单</RimCord_TemplateContext_menu>
+  <RimCord_TemplateContext_Event>事件：{0}</RimCord_TemplateContext_Event>
+  <RimCord_TemplateContext_DefaultNote>在游戏中没有其他情境适用时使用。其他情境的空字段会从这里继承。</RimCord_TemplateContext_DefaultNote>
+  <RimCord_TemplateContext_InheritNote>空字段从默认情境继承。</RimCord_TemplateContext_InheritNote>
+  <RimCord_Template_Details>详情（第一行）</RimCord_Template_Details>
+  <RimCord_Template_State>状态（第二行）</RimCord_Template_State>
+  <RimCord_Template_LargeText>大图提示</RimCord_Template_LargeText>
+  <RimCord_Template_SmallText>小图提示</RimCord_Template_SmallText>
+  <RimCord_Template_Inherited>已继承：{0}</RimCord_Template_Inherited>
+  <RimCord_ResetContext>重置此情境</RimCord_ResetContext>
+  <RimCord_TemplateSyntax>语法：{colony} 插入一个值。{colony|faction} 使用第一个有值的项。[ 文本 {wealth} ] 在其中占位符为空时消失。要输入括号本身，请写 {{ }} 或 [[ ]]。</RimCord_TemplateSyntax>
+  <RimCord_Placeholders>占位符</RimCord_Placeholders>
+  <RimCord_Search>搜索</RimCord_Search>
+  <RimCord_PlaceholderInsertHelp>点击占位符可将其添加到最后编辑的字段，并同时复制到剪贴板。</RimCord_PlaceholderInsertHelp>
+  <RimCord_PhGroup_colony>殖民地</RimCord_PhGroup_colony>
+  <RimCord_PhGroup_population>人口</RimCord_PhGroup_population>
+  <RimCord_PhGroup_time>时间</RimCord_PhGroup_time>
+  <RimCord_PhGroup_world>世界</RimCord_PhGroup_world>
+  <RimCord_PhGroup_events>事件与威胁</RimCord_PhGroup_events>
+  <RimCord_PhGroup_menu>菜单</RimCord_PhGroup_menu>
+  <RimCord_PhGroup_dlc>DLC</RimCord_PhGroup_dlc>
+  <RimCord_Template_UnknownPlaceholder>未知占位符：{0}</RimCord_Template_UnknownPlaceholder>
+  <RimCord_Template_InvalidName>无效的占位符名称：{0}</RimCord_Template_InvalidName>
+  <RimCord_Template_TooLong>模板超过 {0} 个字符</RimCord_Template_TooLong>
+  <RimCord_Template_UnclosedBrace>{ 没有闭合</RimCord_Template_UnclosedBrace>
+  <RimCord_Template_StrayBrace>} 没有对应的 {</RimCord_Template_StrayBrace>
+  <RimCord_Template_UnclosedBracket>[ 没有闭合</RimCord_Template_UnclosedBracket>
+  <RimCord_Template_StrayBracket>] 没有对应的 [</RimCord_Template_StrayBracket>
+  <RimCord_Template_TooDeep>嵌套的 [ ] 组太多</RimCord_Template_TooDeep>
+  <RimCord_Ph_colony>殖民地（定居点）名称</RimCord_Ph_colony>
+  <RimCord_Ph_faction>你的派系名称</RimCord_Ph_faction>
+  <RimCord_Ph_settlements>你的定居点数量</RimCord_Ph_settlements>
+  <RimCord_Ph_wealth>殖民地财富</RimCord_Ph_wealth>
+  <RimCord_Ph_mood>殖民者平均心情（百分比）</RimCord_Ph_mood>
+  <RimCord_Ph_mood_label>带标签的平均心情</RimCord_Ph_mood_label>
+  <RimCord_Ph_research>当前研究项目</RimCord_Ph_research>
+  <RimCord_Ph_research_progress>研究进度</RimCord_Ph_research_progress>
+  <RimCord_Ph_activity>检测到的殖民地活动</RimCord_Ph_activity>
+  <RimCord_Ph_colonists>所选范围内的殖民者</RimCord_Ph_colonists>
+  <RimCord_Ph_total_colonists>你派系所有自由殖民者</RimCord_Ph_total_colonists>
+  <RimCord_Ph_caravan_colonists>商队中的殖民者</RimCord_Ph_caravan_colonists>
+  <RimCord_Ph_prisoners>囚犯</RimCord_Ph_prisoners>
+  <RimCord_Ph_slaves>奴隶</RimCord_Ph_slaves>
+  <RimCord_Ph_children>儿童</RimCord_Ph_children>
+  <RimCord_Ph_animals>殖民地动物</RimCord_Ph_animals>
+  <RimCord_Ph_mechanoids>殖民地机械体</RimCord_Ph_mechanoids>
+  <RimCord_Ph_population>按人口显示设置生成的文字</RimCord_Ph_population>
+  <RimCord_Ph_colonists_label>带标签的殖民者人数</RimCord_Ph_colonists_label>
+  <RimCord_Ph_year>游戏年份</RimCord_Ph_year>
+  <RimCord_Ph_year_label>带标签的年份</RimCord_Ph_year_label>
+  <RimCord_Ph_quadrum>季度</RimCord_Ph_quadrum>
+  <RimCord_Ph_season>季节</RimCord_Ph_season>
+  <RimCord_Ph_day>季度中的日期</RimCord_Ph_day>
+  <RimCord_Ph_days_survived>建立殖民地以来的天数</RimCord_Ph_days_survived>
+  <RimCord_Ph_days_survived_label>带标签的存活天数</RimCord_Ph_days_survived_label>
+  <RimCord_Ph_date>季度和年份</RimCord_Ph_date>
+  <RimCord_Ph_biome>生态区</RimCord_Ph_biome>
+  <RimCord_Ph_temperature>室外温度</RimCord_Ph_temperature>
+  <RimCord_Ph_weather>天气</RimCord_Ph_weather>
+  <RimCord_Ph_storyteller>叙事者</RimCord_Ph_storyteller>
+  <RimCord_Ph_difficulty>难度</RimCord_Ph_difficulty>
+  <RimCord_Ph_status>游戏中、暂停或主菜单</RimCord_Ph_status>
+  <RimCord_Ph_game_version>RimWorld 版本</RimCord_Ph_game_version>
+  <RimCord_Ph_event>当前事件</RimCord_Ph_event>
+  <RimCord_Ph_event_detail>事件的补充信息</RimCord_Ph_event_detail>
+  <RimCord_Ph_event_count>事件重复的次数，例如 ×3</RimCord_Ph_event_count>
+  <RimCord_Ph_hostiles>活跃敌人数量</RimCord_Ph_hostiles>
+  <RimCord_Ph_hostiles_label>带标签的敌人数量</RimCord_Ph_hostiles_label>
+  <RimCord_Ph_hostile_faction>进攻的派系</RimCord_Ph_hostile_faction>
+  <RimCord_Ph_wounded>倒地或流血的殖民者</RimCord_Ph_wounded>
+  <RimCord_Ph_wounded_label>带标签的伤员数</RimCord_Ph_wounded_label>
+  <RimCord_Ph_paused_context>暂停时显示的氛围文字</RimCord_Ph_paused_context>
+  <RimCord_Ph_caravan_members>行进中商队的殖民者</RimCord_Ph_caravan_members>
+  <RimCord_Ph_caravan_members_label>带标签的商队殖民者人数</RimCord_Ph_caravan_members_label>
+  <RimCord_Ph_caravan_eta>商队预计到达时间</RimCord_Ph_caravan_eta>
+  <RimCord_Ph_ui_context>当前界面（主菜单、创建世界等）</RimCord_Ph_ui_context>
+  <RimCord_Ph_menu_activity>你在主菜单中做的事</RimCord_Ph_menu_activity>
+  <RimCord_Ph_mods>启用的模组数量</RimCord_Ph_mods>
+  <RimCord_Ph_mods_label>带标签的模组数量</RimCord_Ph_mods_label>
+  <RimCord_Ph_dlcs>启用的 DLC</RimCord_Ph_dlcs>
+  <RimCord_Ph_dlc_count>启用的 DLC 数量</RimCord_Ph_dlc_count>
+  <RimCord_Ph_royal_title>殖民地中最高的皇家头衔</RimCord_Ph_royal_title>
+  <RimCord_Ph_ideoligion>你的主要文化信仰</RimCord_Ph_ideoligion>
+  <RimCord_Ph_xenotype>殖民者中最常见的异种</RimCord_Ph_xenotype>
+  <RimCord_Ph_monolith_level>虚空巨石等级</RimCord_Ph_monolith_level>
+  <RimCord_Ph_entities_contained>收容平台上的实体</RimCord_Ph_entities_contained>
+  <RimCord_Ph_gravship>当前地图上的重力飞船名称</RimCord_Ph_gravship>
+  <RimCord_Ph_planet_layer>不在地表时所在的太空层（轨道）</RimCord_Ph_planet_layer>
+  <RimCord_ActivitiesEnabled>检测殖民地正在做什么</RimCord_ActivitiesEnabled>
+  <RimCord_ActivitiesEnabled_Tip>活动用于 {activity} 占位符和活动图片。</RimCord_ActivitiesEnabled_Tip>
+  <RimCord_HeuristicActivities>包含推测的活动</RimCord_HeuristicActivities>
+  <RimCord_HeuristicActivities_Tip>工作类活动根据大多数清醒殖民者在做的事推测得出，在诊断中标记为推测。</RimCord_HeuristicActivities_Tip>
+  <RimCord_ActivityMinSeconds>每个活动最短显示：{0} 秒</RimCord_ActivityMinSeconds>
+  <RimCord_ActivityCategory_Colony>殖民地生活（交易、访客、养伤）</RimCord_ActivityCategory_Colony>
+  <RimCord_ActivityCategory_Work>工作（建造、研究、种植等）</RimCord_ActivityCategory_Work>
+  <RimCord_ActivityCategory_Military>战斗</RimCord_ActivityCategory_Military>
+  <RimCord_ActivityCategory_Travel>旅行（世界地图、商队、发射）</RimCord_ActivityCategory_Travel>
+  <RimCord_ActivityCategory_Interface>界面</RimCord_ActivityCategory_Interface>
+  <RimCord_ActivityCategory_Dlc>DLC 活动</RimCord_ActivityCategory_Dlc>
+  <RimCord_CurrentActivity>当前活动：{0}（{1}）</RimCord_CurrentActivity>
+  <RimCord_Heuristic>推测</RimCord_Heuristic>
+  <RimCord_Confirmed>已确认</RimCord_Confirmed>
+  <RimCord_Activity_NewSettlement>正在建立新定居点</RimCord_Activity_NewSettlement>
+  <RimCord_Activity_ExpandingColony>正在扩建殖民地</RimCord_Activity_ExpandingColony>
+  <RimCord_Activity_ManagingColony>正在管理殖民地</RimCord_Activity_ManagingColony>
+  <RimCord_Activity_Recovering>正在照料伤员</RimCord_Activity_Recovering>
+  <RimCord_Activity_Construction>正在建造</RimCord_Activity_Construction>
+  <RimCord_Activity_Research>正在研究</RimCord_Activity_Research>
+  <RimCord_Activity_Research_Project>正在研究 {0}</RimCord_Activity_Research_Project>
+  <RimCord_Activity_Farming>正在种植</RimCord_Activity_Farming>
+  <RimCord_Activity_Crafting>正在制作</RimCord_Activity_Crafting>
+  <RimCord_Activity_Mining>正在采矿</RimCord_Activity_Mining>
+  <RimCord_Activity_Hunting>正在狩猎</RimCord_Activity_Hunting>
+  <RimCord_Activity_Surgery>正在做手术</RimCord_Activity_Surgery>
+  <RimCord_Activity_ManagingPrisoners>正在管理囚犯</RimCord_Activity_ManagingPrisoners>
+  <RimCord_Activity_HandlingAnimals>正在驯服和训练动物</RimCord_Activity_HandlingAnimals>
+  <RimCord_Activity_Trading>正在交易</RimCord_Activity_Trading>
+  <RimCord_Activity_HostingVisitors>正在接待访客</RimCord_Activity_HostingVisitors>
+  <RimCord_Activity_Defending>正在保卫殖民地</RimCord_Activity_Defending>
+  <RimCord_Activity_Defending_Faction>正在抵御 {0}</RimCord_Activity_Defending_Faction>
+  <RimCord_Activity_AttackingSettlement>正在进攻定居点</RimCord_Activity_AttackingSettlement>
+  <RimCord_Activity_AttackingSettlement_Named>正在进攻 {0}</RimCord_Activity_AttackingSettlement_Named>
+  <RimCord_Activity_WorldMap>正在查看世界地图</RimCord_Activity_WorldMap>
+  <RimCord_Activity_Caravan>正在随商队旅行</RimCord_Activity_Caravan>
+  <RimCord_Activity_LeavingPlanet>正在发射飞船</RimCord_Activity_LeavingPlanet>
+  <RimCord_Activity_Psycasting>正在施展心灵能力</RimCord_Activity_Psycasting>
+  <RimCord_Activity_Ritual>正在举行仪式</RimCord_Activity_Ritual>
+  <RimCord_Activity_Ritual_Named>正在举行仪式：{0}</RimCord_Activity_Ritual_Named>
+  <RimCord_Activity_Conversion>正在劝人皈依文化信仰</RimCord_Activity_Conversion>
+  <RimCord_Activity_GeneWork>正在处理基因</RimCord_Activity_GeneWork>
+  <RimCord_Activity_GeneExtraction>正在提取基因</RimCord_Activity_GeneExtraction>
+  <RimCord_Activity_GeneAssembly>正在组装异种基因</RimCord_Activity_GeneAssembly>
+  <RimCord_Activity_GeneImplant>正在植入异种胚</RimCord_Activity_GeneImplant>
+  <RimCord_Activity_Mechanitor>正在培育机械体</RimCord_Activity_Mechanitor>
+  <RimCord_Activity_AnomalyResearch>正在研究异象</RimCord_Activity_AnomalyResearch>
+  <RimCord_Activity_Gravship>正在驾驶重力飞船</RimCord_Activity_Gravship>
+  <RimCord_Activity_GravshipConstruction>正在建造重力飞船</RimCord_Activity_GravshipConstruction>
+  <RimCord_Activity_Orbit>在轨道上</RimCord_Activity_Orbit>
+  <RimCord_Activity_Shuttle>正在乘穿梭机旅行</RimCord_Activity_Shuttle>
+  <RimCord_EventsEnabled>显示事件和警报</RimCord_EventsEnabled>
+  <RimCord_EventsEnabled_Tip>信件、威胁和紧急情况按优先级显示。</RimCord_EventsEnabled_Tip>
+  <RimCord_EventMinSeconds>最短显示时间：{0} 秒</RimCord_EventMinSeconds>
+  <RimCord_EventMaxAge>丢弃早于此时间的事件：{0} 秒</RimCord_EventMaxAge>
+  <RimCord_Priority>优先级：{0}</RimCord_Priority>
+  <RimCord_ResetPriorities>重置优先级</RimCord_ResetPriorities>
+  <RimCord_EventCategory_colony_destroyed>殖民地覆灭</RimCord_EventCategory_colony_destroyed>
+  <RimCord_EventCategory_raid>袭击与威胁</RimCord_EventCategory_raid>
+  <RimCord_EventCategory_emergency>紧急情况（火灾、饥饿、寒冷、疾病等）</RimCord_EventCategory_emergency>
+  <RimCord_EventCategory_death>死亡</RimCord_EventCategory_death>
+  <RimCord_EventCategory_mentalbreak>精神崩溃</RimCord_EventCategory_mentalbreak>
+  <RimCord_EventCategory_arrival>到来（加入、出生、好消息）</RimCord_EventCategory_arrival>
+  <RimCord_EventCategory_quest>任务</RimCord_EventCategory_quest>
+  <RimCord_EventCategory_condition>环境状况（太阳耀斑、毒尘等）</RimCord_EventCategory_condition>
+  <RimCord_EventCategory_letter>其他信件</RimCord_EventCategory_letter>
+  <RimCord_EventGeneric_colony_destroyed>殖民地已陷落</RimCord_EventGeneric_colony_destroyed>
+  <RimCord_EventGeneric_raid>正遭受攻击</RimCord_EventGeneric_raid>
+  <RimCord_EventGeneric_emergency>正在应对紧急情况</RimCord_EventGeneric_emergency>
+  <RimCord_EventGeneric_death>正在哀悼逝者</RimCord_EventGeneric_death>
+  <RimCord_EventGeneric_mentalbreak>有殖民者精神崩溃了</RimCord_EventGeneric_mentalbreak>
+  <RimCord_EventGeneric_arrival>好消息</RimCord_EventGeneric_arrival>
+  <RimCord_EventGeneric_quest>新任务</RimCord_EventGeneric_quest>
+  <RimCord_EventGeneric_condition>奇怪的状况</RimCord_EventGeneric_condition>
+  <RimCord_EventGeneric_letter>发生了一些事</RimCord_EventGeneric_letter>
+  <RimCord_Event_MentalBreak>{0}：{1}</RimCord_Event_MentalBreak>
+  <RimCord_Event_ColonyDestroyed>殖民地已陷落</RimCord_Event_ColonyDestroyed>
+  <RimCord_Emergency_Manhunter>猎杀人类的动物</RimCord_Emergency_Manhunter>
+  <RimCord_Emergency_Infestation>虫群侵扰</RimCord_Emergency_Infestation>
+  <RimCord_Emergency_Breach>收容失效</RimCord_Emergency_Breach>
+  <RimCord_Emergency_Fire>殖民地起火</RimCord_Emergency_Fire>
+  <RimCord_Emergency_Starvation>殖民者在挨饿</RimCord_Emergency_Starvation>
+  <RimCord_Emergency_FoodShortage>食物快吃完了</RimCord_Emergency_FoodShortage>
+  <RimCord_Emergency_Cold>严寒</RimCord_Emergency_Cold>
+  <RimCord_Emergency_Heat>酷热</RimCord_Emergency_Heat>
+  <RimCord_Emergency_Disease>疾病暴发</RimCord_Emergency_Disease>
+  <RimCord_Emergency_Injuries_One>{0} 名殖民者重伤</RimCord_Emergency_Injuries_One>
+  <RimCord_Emergency_Injuries_Many>{0} 名殖民者重伤</RimCord_Emergency_Injuries_Many>
+  <RimCord_Emergency_PrisonBreak>囚犯越狱</RimCord_Emergency_PrisonBreak>
+  <RimCord_Emergency_Power>电力不足</RimCord_Emergency_Power>
+  <RimCord_Dlc_Royalty>Royalty</RimCord_Dlc_Royalty>
+  <RimCord_Dlc_Ideology>Ideology</RimCord_Dlc_Ideology>
+  <RimCord_Dlc_Biotech>Biotech</RimCord_Dlc_Biotech>
+  <RimCord_Dlc_Anomaly>Anomaly</RimCord_Dlc_Anomaly>
+  <RimCord_Dlc_Odyssey>Odyssey</RimCord_Dlc_Odyssey>
+  <RimCord_Dlc_Royalty_Tip>皇家头衔、心灵能力、穿梭机和典礼。</RimCord_Dlc_Royalty_Tip>
+  <RimCord_Dlc_Ideology_Tip>文化信仰名称、仪式和皈依。</RimCord_Dlc_Ideology_Tip>
+  <RimCord_Dlc_Biotech_Tip>异种、基因工作和机械体培育。</RimCord_Dlc_Biotech_Tip>
+  <RimCord_Dlc_Anomaly_Tip>巨石等级、收容的实体、研究和收容失效。</RimCord_Dlc_Anomaly_Tip>
+  <RimCord_Dlc_Odyssey_Tip>重力飞船名称、飞行和轨道。</RimCord_Dlc_Odyssey_Tip>
+  <RimCord_Dlc_NotActive>本局游戏未启用</RimCord_Dlc_NotActive>
+  <RimCord_Dlc_Disabled>已关闭</RimCord_Dlc_Disabled>
+  <RimCord_Dlc_Failed>多次出错后已停止（见日志）</RimCord_Dlc_Failed>
+  <RimCord_Dlc_Running>运行中</RimCord_Dlc_Running>
+  <RimCord_PopulationScope>统计殖民者的范围</RimCord_PopulationScope>
+  <RimCord_PopulationScope_CurrentMap>你正在查看的地图</RimCord_PopulationScope_CurrentMap>
+  <RimCord_PopulationScope_CurrentSettlement>当前定居点</RimCord_PopulationScope_CurrentSettlement>
+  <RimCord_PopulationScope_Faction>整个派系（所有地图和商队）</RimCord_PopulationScope_Faction>
+  <RimCord_PopulationScope_CurrentMap_Tip>只统计当前显示地图上的角色。</RimCord_PopulationScope_CurrentMap_Tip>
+  <RimCord_PopulationScope_CurrentSettlement_Tip>你的主基地地图，即使你在看别的地图或世界。</RimCord_PopulationScope_CurrentSettlement_Tip>
+  <RimCord_PopulationScope_Faction_Tip>所有地图、商队和运输舱。每个角色只计一次。</RimCord_PopulationScope_Faction_Tip>
+  <RimCord_PopulationDisplay>人数显示方式</RimCord_PopulationDisplay>
+  <RimCord_PopulationDisplay_Party>Discord 队伍人数（2/7）</RimCord_PopulationDisplay_Party>
+  <RimCord_PopulationDisplay_Text>文字</RimCord_PopulationDisplay_Text>
+  <RimCord_PopulationDisplay_Both>两者都显示</RimCord_PopulationDisplay_Both>
+  <RimCord_PopulationDisplay_Hidden>隐藏</RimCord_PopulationDisplay_Hidden>
+  <RimCord_PopulationDisplay_Party_Tip>Discord 会在状态行旁显示人数。</RimCord_PopulationDisplay_Party_Tip>
+  <RimCord_PopulationDisplay_Text_Tip>{population} 占位符显示为“7 名殖民者”。</RimCord_PopulationDisplay_Text_Tip>
+  <RimCord_PopulationDisplay_Both_Tip>队伍人数和文字。</RimCord_PopulationDisplay_Both_Tip>
+  <RimCord_PopulationDisplay_Hidden_Tip>不显示殖民者人数。</RimCord_PopulationDisplay_Hidden_Tip>
+  <RimCord_PopulationNote>囚犯、奴隶、儿童、动物和机械体都有各自的占位符。</RimCord_PopulationNote>
+  <RimCord_Colonists>殖民者</RimCord_Colonists>
+  <RimCord_ColonyLost>殖民地已失去</RimCord_ColonyLost>
+  <RimCord_Count_Colonists_One>{0} 名殖民者</RimCord_Count_Colonists_One>
+  <RimCord_Count_Colonists_Many>{0} 名殖民者</RimCord_Count_Colonists_Many>
+  <RimCord_Count_Days_One>已存活 {0} 天</RimCord_Count_Days_One>
+  <RimCord_Count_Days_Many>已存活 {0} 天</RimCord_Count_Days_Many>
+  <RimCord_Count_DaysRemaining_One>还剩 {0} 天</RimCord_Count_DaysRemaining_One>
+  <RimCord_Count_DaysRemaining_Many>还剩 {0} 天</RimCord_Count_DaysRemaining_Many>
+  <RimCord_Count_HoursRemaining_One>还剩 {0} 小时</RimCord_Count_HoursRemaining_One>
+  <RimCord_Count_HoursRemaining_Many>还剩 {0} 小时</RimCord_Count_HoursRemaining_Many>
+  <RimCord_Count_Hostiles_One>{0} 名敌人</RimCord_Count_Hostiles_One>
+  <RimCord_Count_Hostiles_Many>{0} 名敌人</RimCord_Count_Hostiles_Many>
+  <RimCord_Count_Mods_One>{0} 个模组</RimCord_Count_Mods_One>
+  <RimCord_Count_Mods_Many>{0} 个模组</RimCord_Count_Mods_Many>
+  <RimCord_Label_Year>{0} 年</RimCord_Label_Year>
+  <RimCord_Label_Date>{0} 年 {1}</RimCord_Label_Date>
+  <RimCord_Label_Mood>心情 {0}%</RimCord_Label_Mood>
+  <RimCord_Label_Wounded>{0} 人受伤</RimCord_Label_Wounded>
+  <RimCord_PrivacyMode_Normal>普通</RimCord_PrivacyMode_Normal>
+  <RimCord_PrivacyMode_Quick>快速隐私</RimCord_PrivacyMode_Quick>
+  <RimCord_PrivacyMode_Generic>仅通用信息</RimCord_PrivacyMode_Generic>
+  <RimCord_PrivacyMode_Disabled>关闭 Rich Presence</RimCord_PrivacyMode_Disabled>
+  <RimCord_PrivacyMode_Normal_Tip>显示下方开关允许的内容。</RimCord_PrivacyMode_Normal_Tip>
+  <RimCord_PrivacyMode_Quick_Tip>额外隐藏名字、财富、模组数量和按钮。</RimCord_PrivacyMode_Quick_Tip>
+  <RimCord_PrivacyMode_Generic_Tip>只显示“正在玩 RimWorld”。</RimCord_PrivacyMode_Generic_Tip>
+  <RimCord_PrivacyMode_Disabled_Tip>清除你的 Discord 状态。</RimCord_PrivacyMode_Disabled_Tip>
+  <RimCord_AnonymizeNames>替换名字而不是隐藏</RimCord_AnonymizeNames>
+  <RimCord_AnonymizeNames_Tip>用“一名殖民者”或“殖民地”代替真实名字。</RimCord_AnonymizeNames_Tip>
+  <RimCord_PrivacyShow>允许在 Rich Presence 中显示：</RimCord_PrivacyShow>
+  <RimCord_Privacy_HiddenByQuick>（被快速隐私隐藏）</RimCord_Privacy_HiddenByQuick>
+  <RimCord_Privacy_ColonyName>殖民地名称</RimCord_Privacy_ColonyName>
+  <RimCord_Privacy_FactionName>派系和文化信仰名称</RimCord_Privacy_FactionName>
+  <RimCord_Privacy_PawnNames>殖民者名字</RimCord_Privacy_PawnNames>
+  <RimCord_Privacy_Population>人口数字</RimCord_Privacy_Population>
+  <RimCord_Privacy_Wealth>财富</RimCord_Privacy_Wealth>
+  <RimCord_Privacy_Biome>生态区</RimCord_Privacy_Biome>
+  <RimCord_Privacy_Temperature>气温和天气</RimCord_Privacy_Temperature>
+  <RimCord_Privacy_Storyteller>叙事者</RimCord_Privacy_Storyteller>
+  <RimCord_Privacy_Difficulty>难度</RimCord_Privacy_Difficulty>
+  <RimCord_Privacy_ModCount>模组数量</RimCord_Privacy_ModCount>
+  <RimCord_Privacy_Dlc>DLC 列表</RimCord_Privacy_Dlc>
+  <RimCord_Privacy_Activity>活动</RimCord_Privacy_Activity>
+  <RimCord_Privacy_Events>事件</RimCord_Privacy_Events>
+  <RimCord_Privacy_SessionTime>已用时间</RimCord_Privacy_SessionTime>
+  <RimCord_Privacy_Buttons>按钮</RimCord_Privacy_Buttons>
+  <RimCord_PrivacyNote>这些规则在所有地方生效：文字、提示、按钮、队伍人数和计时器，包括自定义模板。</RimCord_PrivacyNote>
+  <RimCord_Anon_ColonyName>殖民地</RimCord_Anon_ColonyName>
+  <RimCord_Anon_FactionName>某个派系</RimCord_Anon_FactionName>
+  <RimCord_Anon_PawnNames>一名殖民者</RimCord_Anon_PawnNames>
+  <RimCord_UpdateSpacing>更新最小间隔：{0} 秒</RimCord_UpdateSpacing>
+  <RimCord_UpdateSpacing_Tip>Discord 每 20 秒大约接受五次更新。数值越大，发送越少。</RimCord_UpdateSpacing_Tip>
+  <RimCord_AllowUnofficialClients>允许非官方 Discord 客户端</RimCord_AllowUnofficialClients>
+  <RimCord_AllowUnofficialClients_Tip>在 Windows 上，RimCord 只连接 Discord、Discord Canary 或 Discord PTB 的管道。使用 arRPC 等其他客户端时请开启。</RimCord_AllowUnofficialClients_Tip>
+  <RimCord_VerboseLogging>详细日志</RimCord_VerboseLogging>
+  <RimCord_VerboseLogging_Tip>将连接详情写入 RimWorld 日志。</RimCord_VerboseLogging_Tip>
+  <RimCord_ImportExport>导入与导出</RimCord_ImportExport>
+  <RimCord_ExportClipboard>复制设置到剪贴板</RimCord_ExportClipboard>
+  <RimCord_ImportClipboard>从剪贴板粘贴设置</RimCord_ImportClipboard>
+  <RimCord_ExportFile>保存设置到文件</RimCord_ExportFile>
+  <RimCord_ImportFile>从文件载入设置</RimCord_ImportFile>
+  <RimCord_ImportFileNote>文件：{0}</RimCord_ImportFileNote>
+  <RimCord_Exported>设置已复制到剪贴板。</RimCord_Exported>
+  <RimCord_ExportedFile>设置已保存到 {0}</RimCord_ExportedFile>
+  <RimCord_Imported>设置已导入。</RimCord_Imported>
+  <RimCord_Import_Confirm>用导入的设置替换 RimCord 的全部设置？</RimCord_Import_Confirm>
+  <RimCord_Import_Empty>没有可导入的内容。</RimCord_Import_Empty>
+  <RimCord_Import_InvalidJson>这不是有效的 RimCord 设置数据。</RimCord_Import_InvalidJson>
+  <RimCord_Import_WrongFormat>这不是 RimCord 2 的设置导出。</RimCord_Import_WrongFormat>
+  <RimCord_Import_NewerVersion>这些设置来自更新版本的 RimCord。请先更新 RimCord 再导入。</RimCord_Import_NewerVersion>
+  <RimCord_Import_TooLarge>设置文件过大。</RimCord_Import_TooLarge>
+  <RimCord_FileError>无法访问文件：{0}</RimCord_FileError>
+  <RimCord_FileMissing>找不到文件：{0}</RimCord_FileMissing>
+  <RimCord_ResetAll>重置所有设置</RimCord_ResetAll>
+  <RimCord_ResetAll_Confirm>将 RimCord 的所有设置恢复为默认值？此操作无法撤销。</RimCord_ResetAll_Confirm>
+  <RimCord_Preview_Title>预览（不会发送到 Discord）</RimCord_Preview_Title>
+  <RimCord_Preview_Live>当前游戏</RimCord_Preview_Live>
+  <RimCord_Preview_Scenario_Raid>袭击</RimCord_Preview_Scenario_Raid>
+  <RimCord_Preview_Scenario_Research>研究</RimCord_Preview_Scenario_Research>
+  <RimCord_Preview_Scenario_Winter>严冬</RimCord_Preview_Scenario_Winter>
+  <RimCord_Preview_Scenario_Caravan>商队</RimCord_Preview_Scenario_Caravan>
+  <RimCord_Preview_Scenario_Paused>暂停</RimCord_Preview_Scenario_Paused>
+  <RimCord_Preview_Scenario_MainMenu>主菜单</RimCord_Preview_Scenario_MainMenu>
+  <RimCord_Preview_Scenario_Gravship>重力飞船</RimCord_Preview_Scenario_Gravship>
+  <RimCord_Preview_Cleared>Rich Presence 已关闭</RimCord_Preview_Cleared>
+  <RimCord_Preview_Party>（{0}/{1}）</RimCord_Preview_Party>
+  <RimCord_Preview_Elapsed>已过 {0}</RimCord_Preview_Elapsed>
+  <RimCord_Preview_Context>情境：{0}</RimCord_Preview_Context>
+  <RimCord_Preview_Quadrum>朱古斯特</RimCord_Preview_Quadrum>
+  <RimCord_Preview_Season>夏季</RimCord_Preview_Season>
+  <RimCord_Preview_Winter>冬季</RimCord_Preview_Winter>
+  <RimCord_Preview_Biome>温带森林</RimCord_Preview_Biome>
+  <RimCord_Preview_Weather>晴朗</RimCord_Preview_Weather>
+  <RimCord_Preview_Difficulty>为生存而战</RimCord_Preview_Difficulty>
+  <RimCord_Preview_Research>微电子学</RimCord_Preview_Research>
+  <RimCord_Preview_Faction>血牙掠夺者</RimCord_Preview_Faction>
+  <RimCord_Preview_Orbit>轨道</RimCord_Preview_Orbit>
+  <RimCord_Status_Playing>正在玩 RimWorld</RimCord_Status_Playing>
+  <RimCord_Status_PlayingRimWorld>正在玩 RimWorld</RimCord_Status_PlayingRimWorld>
+  <RimCord_Status_Paused>游戏已暂停</RimCord_Status_Paused>
+  <RimCord_MainMenu>主菜单</RimCord_MainMenu>
+  <RimCord_BrowsingMods>正在浏览模组和设置</RimCord_BrowsingMods>
+  <RimCord_Ui_None>RimWorld</RimCord_Ui_None>
+  <RimCord_Ui_MainMenu>主菜单</RimCord_Ui_MainMenu>
+  <RimCord_Ui_ModsConfig>正在管理模组</RimCord_Ui_ModsConfig>
+  <RimCord_Ui_Loading>载入中</RimCord_Ui_Loading>
+  <RimCord_Ui_CreatingWorld>正在创建世界</RimCord_Ui_CreatingWorld>
+  <RimCord_Ui_SelectingSite>正在选择着陆点</RimCord_Ui_SelectingSite>
+  <RimCord_Ui_CreatingColonists>正在挑选殖民者</RimCord_Ui_CreatingColonists>
+  <RimCord_Ui_StartingColony>正在开始新殖民地</RimCord_Ui_StartingColony>
+  <RimCord_Ui_InGame>游戏中</RimCord_Ui_InGame>
+  <RimCord_Ui_GameOver>游戏结束</RimCord_Ui_GameOver>
+  <RimCord_Paused_Planning>正在规划</RimCord_Paused_Planning>
+  <RimCord_Paused_Raid_Assault>暂停：策划反击</RimCord_Paused_Raid_Assault>
+  <RimCord_Paused_Raid_Sappers>暂停：他们绕开了杀戮区</RimCord_Paused_Raid_Sappers>
+  <RimCord_Paused_Raid_Siege>暂停：他们带了迫击炮</RimCord_Paused_Raid_Siege>
+  <RimCord_Paused_Raid_Mechanoid>暂停：机械体威胁</RimCord_Paused_Raid_Mechanoid>
+  <RimCord_Paused_SolarFlare>暂停：断电（太阳耀斑）</RimCord_Paused_SolarFlare>
+  <RimCord_Paused_ToxicFallout>暂停：封锁（毒尘）</RimCord_Paused_ToxicFallout>
+  <RimCord_Paused_Eclipse>暂停：一片黑暗（日食）</RimCord_Paused_Eclipse>
+  <RimCord_Paused_Aurora>暂停：欣赏极光</RimCord_Paused_Aurora>
+  <RimCord_Paused_HeatWave>暂停：避暑（热浪）</RimCord_Paused_HeatWave>
+  <RimCord_Paused_ColdSnap>暂停：取暖（寒流）</RimCord_Paused_ColdSnap>
+  <RimCord_Paused_VolcanicWinter>暂停：火山冬天</RimCord_Paused_VolcanicWinter>
+  <RimCord_Paused_Flashstorm>暂停：雷暴将至</RimCord_Paused_Flashstorm>
+  <RimCord_Paused_OrbitalTrader>暂停：和轨道商人讨价还价</RimCord_Paused_OrbitalTrader>
+  <RimCord_Paused_NightShift>暂停：夜班</RimCord_Paused_NightShift>
+  <RimCord_Paused_Rain>暂停：暴风雨天气</RimCord_Paused_Rain>
+  <RimCord_Paused_Snow>暂停：冰封荒原</RimCord_Paused_Snow>
+  <RimCord_Paused_Condition_Generic>暂停：{0}</RimCord_Paused_Condition_Generic>
+  <RimCord_Diag_NotRunning>RimCord 未在运行。请在日志中查看启动错误。</RimCord_Diag_NotRunning>
+  <RimCord_Diag_State>Discord 连接：{0}</RimCord_Diag_State>
+  <RimCord_Diag_Transport>传输方式：{0}（{1}）</RimCord_Diag_Transport>
+  <RimCord_Diag_LastAttempt>上次连接尝试：{0}</RimCord_Diag_LastAttempt>
+  <RimCord_Diag_LastConnected>已连接：{0}</RimCord_Diag_LastConnected>
+  <RimCord_Diag_LastSend>上次发送更新：{0}</RimCord_Diag_LastSend>
+  <RimCord_Diag_LastAck>Discord 上次确认更新：{0}</RimCord_Diag_LastAck>
+  <RimCord_Diag_NextSend>下次允许更新：{0}</RimCord_Diag_NextSend>
+  <RimCord_Diag_NextReconnect>下次重连：{0}</RimCord_Diag_NextReconnect>
+  <RimCord_Diag_Reconnects>连续失败次数：{0}</RimCord_Diag_Reconnects>
+  <RimCord_Diag_LastError>上次错误：{0}</RimCord_Diag_LastError>
+  <RimCord_Diag_Context>界面：{0}，模板情境：{1}</RimCord_Diag_Context>
+  <RimCord_Diag_Activity>活动：{0}（{1}）</RimCord_Diag_Activity>
+  <RimCord_Diag_Event>事件：{0}，等待中：{1}</RimCord_Diag_Event>
+  <RimCord_Diag_Versions>RimCord {0}，RimWorld {1}，{2}</RimCord_Diag_Versions>
+  <RimCord_Diag_OtherRpcMod>另一个 Discord 模组已启用：{0}。两个模组可能互相覆盖状态。</RimCord_Diag_OtherRpcMod>
+  <RimCord_Diag_Never>从未</RimCord_Diag_Never>
+  <RimCord_Diag_Now>现在</RimCord_Diag_Now>
+  <RimCord_Diag_SecondsAgo>{0} 秒前</RimCord_Diag_SecondsAgo>
+  <RimCord_Diag_InSeconds>{0} 秒后</RimCord_Diag_InSeconds>
+  <RimCord_Diag_Reconnect>重新连接</RimCord_Diag_Reconnect>
+  <RimCord_Diag_Refresh>重新发送</RimCord_Diag_Refresh>
+  <RimCord_Diag_ClearEvents>清空事件</RimCord_Diag_ClearEvents>
+  <RimCord_Diag_Copy>复制报告</RimCord_Diag_Copy>
+  <RimCord_Diag_Copied>诊断信息已复制到剪贴板。</RimCord_Diag_Copied>
+  <RimCord_Diag_Payload>上次发送的数据</RimCord_Diag_Payload>
+  <RimCord_Diag_PayloadNote>应用隐私规则后实际发送给 Discord 的内容。</RimCord_Diag_PayloadNote>
+  <RimCord_Diag_None>无</RimCord_Diag_None>
+  <RimCord_Diag_Performance>性能</RimCord_Diag_Performance>
+  <RimCord_Diag_ResetPerf>重置计时</RimCord_Diag_ResetPerf>
+  <RimCord_Diag_Events>事件队列</RimCord_Diag_Events>
+  <RimCord_Diag_Recent>最近结束：</RimCord_Diag_Recent>
+  <RimCord_IpcState_Stopped>已停止</RimCord_IpcState_Stopped>
+  <RimCord_IpcState_Disconnected>未连接</RimCord_IpcState_Disconnected>
+  <RimCord_IpcState_Connecting>连接中</RimCord_IpcState_Connecting>
+  <RimCord_IpcState_Connected>已连接</RimCord_IpcState_Connected>
+  <!-- Integrations (public API) -->
+  <RimCord_Section_Integrations>集成</RimCord_Section_Integrations>
+  <RimCord_Int_Intro>其他模组可以通过 RimCord 的 API 向你的状态添加事件、活动和占位符。它们和其他内容一样，受你的隐私设置和 RimCord 的发送频率限制约束。</RimCord_Int_Intro>
+  <RimCord_Int_Master>允许其他模组补充我的状态</RimCord_Int_Master>
+  <RimCord_Int_Master_Tip>关闭：忽略下面所有集成，它们添加的内容会消失。</RimCord_Int_Master_Tip>
+  <RimCord_Int_None>还没有模组注册 RimCord API。</RimCord_Int_None>
+  <RimCord_Int_Api>API 版本 {0}</RimCord_Int_Api>
+  <RimCord_Int_Enabled>已启用</RimCord_Int_Enabled>
+  <RimCord_Int_Enabled_Tip>关闭：该模组的事件、活动和占位符会立即移除。</RimCord_Int_Enabled_Tip>
+  <RimCord_Int_Events>事件</RimCord_Int_Events>
+  <RimCord_Int_Activities>活动</RimCord_Int_Activities>
+  <RimCord_Int_Placeholders>占位符</RimCord_Int_Placeholders>
+  <RimCord_Int_Artwork>允许外部图片链接</RimCord_Int_Artwork>
+  <RimCord_Int_Artwork_Tip>关闭：只显示 RimCord 已上传到 Discord 的图片。开启：该模组也可以指向 https 图片链接。RimCord 不会检查链接能否加载。</RimCord_Int_Artwork_Tip>
+  <RimCord_Int_Priority>优先级偏移：{0}</RimCord_Int_Priority>
+  <RimCord_Int_Priority_Tip>加到该模组事件和活动的优先级上。它们始终低于袭击和紧急情况。</RimCord_Int_Priority_Tip>
+  <RimCord_Int_Reset>重置该模组的设置</RimCord_Int_Reset>
+  <RimCord_Int_Resume>恢复</RimCord_Int_Resume>
+  <RimCord_Int_Status>状态：{0}</RimCord_Int_Status>
+  <RimCord_Int_Status_Active>运行中</RimCord_Int_Status_Active>
+  <RimCord_Int_Status_Disabled>已关闭</RimCord_Int_Status_Disabled>
+  <RimCord_Int_Status_Suspended>多次出错后已暂停</RimCord_Int_Status_Suspended>
+  <RimCord_Int_Status_Incompatible>需要 API {0}，RimCord 为 {1}</RimCord_Int_Status_Incompatible>
+  <RimCord_Int_Summary>{0} 个进行中事件，{1} 个活动提供者，{2} 个占位符，{3} 张图片</RimCord_Int_Summary>
+  <RimCord_Int_Package>包 {0}，版本 {1}</RimCord_Int_Package>
+  <RimCord_Int_LastError>最近错误：{0}</RimCord_Int_LastError>
+  <RimCord_PhGroup_external>其他模组</RimCord_PhGroup_external>
 </LanguageData>
